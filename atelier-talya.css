@@ -2688,3 +2688,19 @@ html body .ec-store .ec-cart-step__change.ec-link {
     }
 
 }
+/* ==========================================
+   ATELIER TALYA — LOADING BACKGROUND
+   DESKTOP & MOBILE
+   ========================================== */
+
+html,
+html body {
+    background-color: #FBF8F2 !important;
+}
+
+html body .ecwid-productBrowser,
+html body .ec-wrapper,
+html body .ec-store,
+html body .ins-tile--product-browser {
+    background-color: #FBF8F2 !important;
+}
