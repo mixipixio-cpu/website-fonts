@@ -1,0 +1,4500 @@
+/* ATELIER TALYA — CLEANED CUSTOM CSS
+   Backup your existing CSS before replacing it.
+   Existing SVG assets and desktop layout retained.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+/* 01 — FONTS */
+@font-face {
+  font-family: 'Clother';
+  src: url('https://mixipixio-cpu.github.io/website-fonts/Clother%20Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Clother';
+  src: url('https://mixipixio-cpu.github.io/website-fonts/Clother%20Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jane Austen';
+  src: url('https://mixipixio-cpu.github.io/website-fonts/JaneAust.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 02 — TYPOGRAPHY */
+html body,
+html body p,
+html body li,
+html body input,
+html body textarea,
+html body select,
+html body label,
+html body .ec-store,
+html body .ec-store * {
+  font-family: 'Clother', sans-serif !important;
+  font-weight: 400;
+}
+html body h1,
+html body h2,
+html body h3,
+html body h4,
+html body h5,
+html body h6,
+html body [class*="title"],
+html body [class*="heading"] {
+  font-family: 'Archivo Black', sans-serif !important;
+}
+html body button,
+html body .button,
+html body [class*="button"],
+html body nav,
+html body nav a,
+html body [class*="menu"] a {
+  font-family: 'Clother', sans-serif !important;
+  font-weight: 500 !important;
+}
+html body .accent-font,
+html body .jane-austen {
+  font-family: 'Jane Austen', cursive !important;
+  font-weight: 400 !important;
+}
+html body h1,
+html body h2,
+html body h3 {
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+html body p { line-height: 1.6; }
+
+/* 03 — HEADER BASE */
+html body .ins-header {
+  position: relative !important;
+  overflow: visible !important;
+}
+html body .ins-header,
+html body .ins-header__wrap,
+html body .ins-header__inner {
+  background-color: #EA73D1 !important;
+}
+html body .ins-header,
+html body .ins-header__wrap,
+html body .ins-header__inner,
+html body .ins-header__row {
+  border: none !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+html body .ins-header__inner::before,
+html body .ins-header__wrap::before {
+  border: none !important;
+  box-shadow: none !important;
+}
+html body .ins-header__logo,
+html body .ins-header__logo a,
+html body .ins-header__logo img {
+  overflow: visible !important;
+  max-height: none !important;
+}
+html body .ins-header__logo img {
+  width: 260px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* 04 — FULL-WIDTH HEADER WAVE */
+/* 04 — HEADER WAVE — NO STRETCHING */
+
+html body .ins-header__wrap::after {
+  content: none !important;
+}
+
+html body .ins-header::after {
+  content: "" !important;
+  display: block !important;
+
+  position: absolute !important;
+  top: calc(100% - 1px) !important;
+  left: 0 !important;
+  right: 0 !important;
+
+  width: 100% !important;
+  height: 42px !important;
+
+  background-image: url("https://mixipixio-cpu.github.io/website-fonts/talya-wave.svg?v=7") !important;
+
+  background-repeat: repeat-x !important;
+  background-position: left top !important;
+
+  /* Preserve the SVG proportions */
+  background-size: 800px 42px !important;
+
+  pointer-events: none !important;
+z-index: 0 !important;}
+
+/* Mobile wave */
+@media (max-width: 768px) {
+  html body .ins-header::after {
+    height: 25px !important;
+    background-size: auto 25px !important;
+  }
+}
+
+
+/* 05 — ATELIER TALYA STICKY HEADER */
+
+/* Target Ecwid's actual header section */
+html body section[id^="tile-header-"] {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 9999 !important;
+  overflow: visible !important;
+}
+
+/* Keep the scalloped edge visible */
+html body section[id^="tile-header-"] .section__animation,
+html body section[id^="tile-header-"] header {
+  overflow: visible !important;
+}
+
+/* 06 — NAVIGATION SQUIGGLE */
+html body .ins-header__menu a,
+html body .ins-header__menu a:hover,
+html body .ins-header__menu a:focus {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+html body .ins-header__menu a::before { content: none !important; }
+html body .ins-header__menu a {
+  position: relative !important;
+  display: inline-block !important;
+  padding-bottom: 14px !important;
+}
+html body .ins-header__menu a::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 10px !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M0 6 Q12.5 0 25 6 T50 6 T75 6 T100 6 T125 6 T150 6 T175 6 T200 6' fill='none' stroke='%23FFFFFF' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-size: 100% 100% !important;
+  opacity: 0 !important;
+  transition: opacity 0.2s ease !important;
+  pointer-events: none !important;
+}
+html body .ins-header__menu a:hover::after,
+html body .ins-header__menu a:focus-visible::after,
+html body .ins-header__menu a[aria-current="page"]::after,
+html body .ins-header__menu a.active::after {
+  opacity: 1 !important;
+}
+
+/* 07 — CUSTOM HEADER ICONS */
+html body .ins-header__icons > a:not(.ins-header__icon--burger) {
+  position: relative !important;
+}
+html body .ins-header__icon--search svg,
+html body .ins-header__icon--favorites svg,
+html body .ins-header__icon--cart svg { opacity: 0 !important; }
+html body .ins-header__icon--search,
+html body .ins-header__icon--favorites,
+html body .ins-header__icon--cart {
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 30px 30px !important;
+}
+html body .ins-header__icon--search {
+  background-image: url('https://mixipixio-cpu.github.io/website-fonts/SEARCH.svg') !important;
+}
+html body .ins-header__icon--favorites {
+  background-image: url('https://mixipixio-cpu.github.io/website-fonts/WISHLIST.svg') !important;
+}
+html body .ins-header__icon--cart {
+  background-image: url('https://mixipixio-cpu.github.io/website-fonts/CART.svg') !important;
+}
+
+/* 09 — DESKTOP HEADER LAYOUT */
+@media (min-width: 769px) {
+  html body .ins-header__inner {
+    min-height: 170px !important;
+    padding-top: 15px !important;
+    padding-bottom: 15px !important;
+    display: flex !important;
+    align-items: center !important;
+  }
+  html body .ins-header__row {
+    width: 100% !important;
+    align-items: center !important;
+    gap: 30px !important;
+  }
+  html body .ins-header__menu-inner {
+    display: flex !important;
+    align-items: center !important;
+    gap: clamp(25px, 4vw, 85px) !important;
+  }
+  html body .ins-header__menu a {
+    font-family: 'Archivo Black', sans-serif !important;
+    font-size: clamp(13px, 1.1vw, 19px) !important;
+    color: #FFFFFF !important;
+    white-space: nowrap !important;
+  }
+
+}
+
+/* 10 — NON-SCROLLING DESKTOP NAVIGATION */
+@media (min-width: 1024px) {
+  html body .ins-header__menu-wrap,
+html body .ins-header__menu-inner,
+html body .ins-header__menu {
+  overflow: visible !important;
+  overflow-x: visible !important;
+  overflow-y: visible !important;
+  max-width: none !important;
+  scrollbar-width: none !important;
+}
+  
+  html body .ins-header__menu-wrap::-webkit-scrollbar,
+  html body .ins-header__menu-inner::-webkit-scrollbar,
+  html body .ins-header__menu::-webkit-scrollbar { display: none !important; }
+  html body .ins-header__menu-inner {
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    gap: 35px !important;
+  }
+  html body .ins-header__menu a {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+  html body .ins-header__scroller { display: none !important; }
+  html body .ins-header__wrap,
+  html body .ins-header__inner,
+  html body .ins-header__row { max-width: none !important; }
+}
+
+/* 11 — CENTRE DESKTOP NAVIGATION RELATIVE TO HEADER */
+@media (min-width: 1200px) {
+  html body .ins-header__inner { position: relative !important; }
+  html body .ins-header__left { position: static !important; }
+  /* Retain this site-specific selector until verified in the live DOM. */
+  html body .ins-header__menu-wrap-data-nosnippet { position: static !important; }
+  html body .ins-header__menu {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: max-content !important;
+    max-width: none !important;
+    margin: 0 !important;
+    flex: none !important;
+  }
+  html body .ins-header__menu-inner {
+    justify-content: center !important;
+    gap: 30px !important;
+    width: max-content !important;
+  }
+}
+
+/* 12 — MOBILE: KEEP NATIVE MENU BEHAVIOUR */
+@media (max-width: 768px) {
+  html body .ins-header__inner { min-height: 75px !important; }
+  html body .ins-header__logo img {
+    width: 150px !important;
+    max-width: 160px !important;
+    height: auto !important;
+  }
+  html body .ins-header::after { height: 25px !important; }
+}
+
+/* ==========================================
+   ATELIER TALYA — MOBILE SEARCH CLEANUP
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Hide duplicate search field in mobile menu */
+  html body .ins-header__search--mobile {
+    display: none !important;
+  }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — MOBILE FAVORITES FIX
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Keep the native Favorites header icon visible */
+  html body .ins-header__icons
+  .ins-header__icon--favorites {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+
+    background-image:
+      url("https://mixipixio-cpu.github.io/website-fonts/WISHLIST.svg") !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 30px 30px !important;
+  }
+
+  /* Hide the duplicate Favorites menu entry */
+  html body .ins-header__sidebar-menu-link:
+  has(> a[title="Favorites"]) {
+    display: none !important;
+  }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — HIDE DUPLICATE FAVORITES
+   MOBILE DROPDOWN ONLY
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Hide Favorites menu row only */
+  html body .ins-header__sidebar-menu-link
+  :is(a[title="Favorites"], a[title="Favourites"]) {
+    display: none !important;
+  }
+
+  /* Also hide the row containing that link */
+  html body .ins-header__sidebar-menu-link:
+  has(a[title="Favorites"], a[title="Favourites"]) {
+    display: none !important;
+  }
+
+}
+
+
+/* ==========================================
+   ATELIER TALYA — MOBILE MENU SQUIGGLES
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Navigation text */
+  html body .ins-header__sidebar-menu-link-title {
+    position: relative !important;
+    display: inline-block !important;
+    overflow: visible !important;
+    max-width: none !important;
+    padding-bottom: 12px !important;
+  }
+
+  /* Squiggle underline */
+  html body .ins-header__sidebar-menu-link-title::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: 9px !important;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0 5 Q12.5 0 25 5 T50 5 T75 5 T100 5' fill='none' stroke='%23FBF8F2' stroke-width='3'/%3E%3C/svg%3E") !important;
+
+    background-repeat: repeat-x !important;
+    background-size: 65px 9px !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: opacity 0.2s ease !important;
+  }
+
+  /* Show on hover, tap or active page */
+  html body .ins-header__sidebar-menu-link:hover
+  .ins-header__sidebar-menu-link-title::after,
+
+  html body .ins-header__sidebar-menu-link:active
+  .ins-header__sidebar-menu-link-title::after,
+
+  html body .ins-header__sidebar-menu-link:focus-within
+  .ins-header__sidebar-menu-link-title::after,
+
+  html body .ins-header__sidebar-menu-link
+  a[aria-current="page"]
+  .ins-header__sidebar-menu-link-title::after {
+    opacity: 1 !important;
+  }
+
+}
+
+
+/* ==========================================
+   ATELIER TALYA — FAVORITES ICON HOVER
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Favorites icon interaction */
+  html body .ins-header__icon--favorites {
+    cursor: pointer !important;
+    transition: opacity 0.2s ease,
+                transform 0.2s ease !important;
+  }
+
+  /* Hover effect */
+  html body .ins-header__icon--favorites:hover {
+    opacity: 0.65 !important;
+    transform: scale(1.08) !important;
+  }
+
+  /* Tap effect */
+  html body .ins-header__icon--favorites:active {
+    opacity: 0.5 !important;
+    transform: scale(0.95) !important;
+  }
+
+}
+
+
+/* ==========================================
+   ATELIER TALYA — HOMEPAGE HERO TYPOGRAPHY
+   ========================================== */
+
+/* WELCOME TO — JANE AUSTEN SCRIPT */
+
+html body .ins-tile__fullscreen-content
+.ins-tile__headline {
+
+  font-family: "Jane Austen",
+               "Brush Script MT",
+               cursive !important;
+
+  font-size: clamp(42px, 5vw, 85px) !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  line-height: 1.1 !important;
+
+  color: #FFFFFF !important;
+  letter-spacing: 0 !important;
+
+  margin-bottom: 4px !important;
+}
+
+/* THE TALYAVERSE — EXISTING HEADER FONT */
+
+html body .ins-tile__fullscreen-content
+.ins-tile__description {
+
+  font-size: clamp(26px, 3.2vw, 55px) !important;
+  font-weight: 900 !important;
+  line-height: 1.05 !important;
+
+  letter-spacing: -0.5px !important;
+  text-transform: uppercase !important;
+
+  color: #FFFFFF !important;
+}
+
+/* REMOVE UNNECESSARY PARAGRAPH SPACING */
+
+html body .ins-tile__fullscreen-content
+.ins-tile__description p {
+
+  margin: 0 !important;
+  line-height: inherit !important;
+}
+
+/* MOBILE TYPOGRAPHY */
+
+@media (max-width: 768px) {
+
+  html body .ins-tile__fullscreen-content
+  .ins-tile__headline {
+
+    font-size: 46px !important;
+    margin-bottom: 5px !important;
+  }
+
+  html body .ins-tile__fullscreen-content
+  .ins-tile__description {
+
+    font-size: 29px !important;
+    letter-spacing: -0.3px !important;
+  }
+
+}
+
+
+/* ==========================================
+   ATELIER TALYA — HERO DESCRIPTION FONT
+   ARCHIVO BLACK
+   ========================================== */
+
+html body .ins-tile__fullscreen-content
+.ins-tile__description,
+html body .ins-tile__fullscreen-content
+.ins-tile__description p {
+
+  font-family: "Archivo Black", sans-serif !important;
+  font-weight: 400 !important;
+
+  text-transform: uppercase !important;
+  color: #FFFFFF !important;
+
+  letter-spacing: -0.5px !important;
+  line-height: 1.05 !important;
+}
+
+/* DESKTOP */
+
+@media (min-width: 769px) {
+  html body .ins-tile__fullscreen-content
+  .ins-tile__description {
+    font-size: clamp(30px, 3.2vw, 55px) !important;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  html body .ins-tile__fullscreen-content
+  .ins-tile__description {
+    font-size: clamp(24px, 6vw, 32px) !important;
+  }
+}
+
+/* ==========================================
+   ATELIER TALYA — SECTION DIVIDER 01
+   LIME + LAVENDER + PALE BLUE
+   ========================================== */
+
+html body section[id^="tile-cover-"]:not(#tile-cover-bnfAa5) {
+  /* Brand colours */
+  --divider-lime: #CEDB67;
+  --divider-lavender: #9BA2CF;
+  --divider-blue: #CBE6E9;
+
+  /* Preserve the 60px section break */
+  border: 0 !important;
+  border-bottom: 60px solid transparent !important;
+
+  /* Remove previous border image */
+  border-image: none !important;
+
+  /* Draw the divider within the border area */
+  background-image:
+    linear-gradient(
+      var(--divider-lime),
+      var(--divider-lime)
+    ),
+    repeating-linear-gradient(
+      90deg,
+      var(--divider-lavender) 0px 30px,
+      var(--divider-blue) 30px 60px
+    ) !important;
+
+  background-size:
+    100% 30px,
+    100% 30px !important;
+
+  background-position:
+    left bottom 30px,
+    left bottom !important;
+
+  background-repeat: no-repeat !important;
+
+  background-origin: border-box !important;
+  background-clip: border-box !important;
+}
+
+/* ==========================================
+   ATELIER TALYA — SCALLOPED BUTTONS
+   ========================================== */
+
+html body {
+  --talya-button-shape:
+    url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/Button.svg");
+}
+
+/* MAIN BUTTONS */
+
+html body .ins-tile a.ins-control--solid,
+html body .ins-tile a.ins-control--button,
+html body button[id$="-submit-button"] {
+  position: relative !important;
+  isolation: isolate !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  min-width: 190px !important;
+  min-height: 95px !important;
+  padding: 24px 38px !important;
+
+  box-sizing: border-box !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  background: transparent !important;
+  box-shadow: none !important;
+
+  color: #FBF8F2 !important;
+  -webkit-text-fill-color: #FBF8F2 !important;
+
+  white-space: nowrap !important;
+}
+
+/* SCALLOPED BACKGROUND */
+
+html body .ins-tile a.ins-control--solid::before,
+html body .ins-tile a.ins-control--button::before,
+html body button[id$="-submit-button"]::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+
+
+background-color:
+  var(
+    --primary-button-color,
+    var(--button-color, var(--fg-accented, #9BA2CF))
+  ) !important;
+
+
+  -webkit-mask-image: var(--talya-button-shape) !important;
+  mask-image: var(--talya-button-shape) !important;
+
+  -webkit-mask-size: 100% 100% !important;
+  mask-size: 100% 100% !important;
+
+  -webkit-mask-position: center !important;
+  mask-position: center !important;
+
+  -webkit-mask-repeat: no-repeat !important;
+  mask-repeat: no-repeat !important;
+
+  pointer-events: none !important;
+}
+
+/* REMOVE INNER RECTANGLES */
+
+html body .ins-tile a.ins-control--solid .ins-control__button,
+html body .ins-tile a.ins-control--button .ins-control__button {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* TEXT — ALWAYS CREAM */
+
+html body .ins-tile a.ins-control--solid,
+html body .ins-tile a.ins-control--button,
+html body button[id$="-submit-button"],
+html body .ins-tile a.ins-control--solid *,
+html body .ins-tile a.ins-control--button *,
+html body button[id$="-submit-button"] * {
+  color: #FBF8F2 !important;
+  -webkit-text-fill-color: #FBF8F2 !important;
+  white-space: nowrap !important;
+}
+
+/* HOVER */
+
+html body .ins-tile a.ins-control--solid:hover,
+html body .ins-tile a.ins-control--button:hover,
+html body button[id$="-submit-button"]:hover {
+  opacity: 0.85 !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  html body .ins-tile a.ins-control--solid,
+  html body .ins-tile a.ins-control--button,
+  html body button[id$="-submit-button"] {
+    min-width: 170px !important;
+    min-height: 85px !important;
+    padding: 20px 32px !important;
+  }
+}
+
+/* ATELIER TALYA — OUR STORY HEADING ONLY */
+
+html body #tile-call-to-action-jjqj34 .ins-tile__title,
+html body #tile-call-to-action-jjqj34 .ins-tile__title span {
+  font-family: "Jane Austen", cursive !important;
+  font-size: clamp(48px, 5vw, 90px) !important;
+  font-weight: 400 !important;
+  line-height: 1.1 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+
+/* ATELIER TALYA — FINAL BUTTON TEXT & HOVER */
+
+/* Keep all button labels white */
+html body .ins-tile .ins-button-wrap a.ins-control,
+html body .ins-tile .ins-button-wrap a.ins-control .ins-control__button,
+html body .ins-tile .ins-button-wrap a.ins-control .ins-control__button *,
+html body button[id$="-submit-button"] {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Remove Ecwid's inner rectangular button layer */
+html body .ins-tile .ins-button-wrap a.ins-control .ins-control__button,
+html body .ins-tile .ins-button-wrap a.ins-control:hover .ins-control__button,
+html body .ins-tile .ins-button-wrap a.ins-control:focus .ins-control__button {
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+/* Keep the existing scalloped SVG and fade on hover */
+html body .ins-tile .ins-button-wrap a.ins-control,
+html body button[id$="-submit-button"] {
+  transition: opacity 0.25s ease !important;
+}
+
+html body .ins-tile .ins-button-wrap a.ins-control:hover,
+html body button[id$="-submit-button"]:hover {
+  opacity: 0.8 !important;
+}
+
+
+/* BUTTONS ONLY — suppress Ecwid rectangular hover overlays.
+   Preserve the scalloped ::before SVG background. */
+html body .ins-tile .ins-button-wrap a.ins-control::after,
+html body .ins-tile .ins-button-wrap a.ins-control .ins-control__button::before,
+html body .ins-tile .ins-button-wrap a.ins-control .ins-control__button::after {
+  content: none !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* Keep the button label white in every interaction state. */
+html body .ins-tile .ins-button-wrap a.ins-control:is(:hover, :focus, :active) .ins-control__button,
+html body .ins-tile .ins-button-wrap a.ins-control:is(:hover, :focus, :active) .ins-control__button * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* ATELIER TALYA — WHITE TEXT ON ALL SCALLOPED BUTTONS */
+
+/* Target the actual text in all Ecwid content buttons */
+html body .ins-tile a.ins-control .ins-control__text,
+html body .ins-tile button.ins-control .ins-control__text,
+html body .ins-tile .ins-button-wrap .ins-control__text,
+html body .ins-tile button[id$="-submit-button"] {
+  filter: none !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Keep the text white during hover, focus and click */
+html body .ins-tile a.ins-control:is(:hover, :focus, :active) .ins-control__text,
+html body .ins-tile button.ins-control:is(:hover, :focus, :active) .ins-control__text,
+html body .ins-tile .ins-button-wrap:hover .ins-control__text {
+  filter: none !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+
+/* ATELIER TALYA — SUBMIT BUTTON TEXT ONLY */
+
+html body button[id$="-submit-button"],
+html body button[id$="-submit-button"] *,
+html body button[id$="-submit-button"]:hover,
+html body button[id$="-submit-button"]:hover * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  filter: none !important;
+}
+
+
+/* ATELIER TALYA — OUR STORY MOBILE ALIGNMENT */
+
+@media (max-width: 768px) {
+
+  /* Centre the paragraph text */
+  html body #tile-call-to-action-jjqj34 .ins-tile__description,
+  html body #tile-call-to-action-jjqj34 .ins-tile__description p {
+    text-align: center !important;
+  }
+
+  /* Centre the button container */
+  html body #tile-call-to-action-jjqj34 .ins-button-wrap {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
+  }
+
+  /* Centre the button label */
+  html body #tile-call-to-action-jjqj34 .ins-control__text {
+    text-align: center !important;
+  }
+}
+
+
+/* ATELIER TALYA — ALL BUTTON TYPOGRAPHY */
+
+html body .ins-tile a.ins-control,
+html body .ins-tile a.ins-control .ins-control__button,
+html body .ins-tile a.ins-control .ins-control__text,
+html body .ins-tile button.ins-control,
+html body button[id$="-submit-button"],
+html body button[id$="-submit-button"] * {
+  font-family: 'Archivo Black', sans-serif !important;
+  font-weight: 400 !important;
+}
+
+
+/* ATELIER TALYA — FOOTER TOP DIVIDER */
+/* Applies to the footer across all pages */
+
+html body section[id^="tile-footer-"] {
+  border-top: 60px solid transparent !important;
+  border-image: none !important;
+
+  background-image:
+    linear-gradient(
+      #CEDB67,
+      #CEDB67
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #EA73D1 0px 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size:
+    100% 30px,
+    100% 30px !important;
+
+  background-position:
+    left top,
+    left top 30px !important;
+
+  background-repeat: no-repeat !important;
+  background-origin: border-box !important;
+  background-clip: border-box !important;
+}
+
+/* ==========================================
+   ATELIER TALYA — FOOTER
+   CLEAN DESKTOP + MOBILE LAYOUT
+   ========================================== */
+
+html body #tile-footer-6Y7hPt {
+  position: relative !important;
+}
+
+/* Remove any fish attached to the outer footer */
+html body #tile-footer-6Y7hPt::before {
+  content: none !important;
+}
+
+/* Fish image — shared styling */
+html body #tile-footer-6Y7hPt footer
+.ins-tile--main-part {
+  position: relative !important;
+}
+
+html body #tile-footer-6Y7hPt footer
+.ins-tile--main-part::before {
+  content: "" !important;
+  position: absolute !important;
+
+  background-image: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/FISH%20ICON.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: contain !important;
+
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+
+/* ==========================================
+   DESKTOP — KEEP EXISTING LAYOUT
+   ========================================== */
+
+@media (min-width: 1024px) {
+
+  /* Main footer grid */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 0 20px 0 280px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Three content columns */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid > div:first-child {
+    display: grid !important;
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 0.7fr)
+      minmax(0, 1.5fr) !important;
+    column-gap: 50px !important;
+    align-items: start !important;
+    width: 100% !important;
+  }
+
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid > div:first-child > div {
+    grid-column: auto !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+  }
+
+  /* Stack links vertically */
+  html body #tile-footer-6Y7hPt footer
+  .section__content .grid-cols-subgrid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  /* Fish — vertically centred on left */
+  html body #tile-footer-6Y7hPt footer
+  .ins-tile--main-part::before {
+    left: 3% !important;
+    right: auto !important;
+    top: 50% !important;
+    bottom: auto !important;
+
+    transform: translateY(-50%) !important;
+
+    width: 200px !important;
+    height: 235px !important;
+  }
+}
+
+
+/* ==========================================
+   MOBILE — TWO COLUMNS + FISH BELOW
+   ========================================== */
+
+@media (max-width: 767px) {
+
+  /* Main footer container */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid {
+    display: block !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Explore + Say Hello side by side */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid > div:first-child {
+    display: grid !important;
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1fr) !important;
+
+    column-gap: 20px !important;
+    row-gap: 35px !important;
+
+    width: 100% !important;
+    align-items: start !important;
+  }
+
+  /* EXPLORE — top left */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid > div:first-child > div:nth-child(1) {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+  }
+
+  /* SAY HELLO — top right */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid > div:first-child > div:nth-child(2) {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+  }
+
+  /* JOIN THE TALYAVERSE — full width below */
+  html body #tile-footer-6Y7hPt footer
+  .section__content > .grid > div:first-child > div:nth-child(3) {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+  }
+
+  /* Newsletter description — natural wrapping */
+  html body #tile-footer-6Y7hPt
+  .max-w-\[320px\] {
+    max-width: none !important;
+    width: 100% !important;
+  }
+
+  html body #tile-footer-6Y7hPt footer
+  .ins-tile__contacts p {
+    white-space: normal !important;
+    max-width: none !important;
+  }
+
+  /* Keep Explore and Say Hello links stacked */
+  html body #tile-footer-6Y7hPt footer
+  .grid-cols-subgrid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    min-width: 0 !important;
+  }
+
+  /* Reserve room for fish after all footer content */
+  html body #tile-footer-6Y7hPt footer
+  .ins-tile--main-part {
+    padding-bottom: 270px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Fish — centred below newsletter */
+  html body #tile-footer-6Y7hPt footer
+  .ins-tile--main-part::before {
+    left: 50% !important;
+    right: auto !important;
+
+    top: auto !important;
+    bottom: 25px !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 180px !important;
+    height: 220px !important;
+  }
+}
+/* ==========================================
+   ATELIER TALYA — FOOTER LINK SQUIGGLES
+   ========================================== */
+
+/* Remove Ecwid's standard underline */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link,
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:hover {
+  text-decoration: none !important;
+  border-bottom: 0 !important;
+}
+
+/* Prepare each link */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link {
+  position: relative !important;
+  display: block !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+}
+
+/* Create the squiggle */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: -4px !important;
+
+  width: 100% !important;
+  height: 6px !important;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6' viewBox='0 0 24 6'%3E%3Cpath d='M0 3 Q3 0 6 3 T12 3 T18 3 T24 3' fill='none' stroke='%23F6BEDC' stroke-width='2'/%3E%3C/svg%3E") !important;
+  background-repeat: repeat-x !important;
+  background-size: 24px 6px !important;
+
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.2s ease !important;
+}
+
+/* Show squiggle on hover */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:hover::after,
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:focus-visible::after {
+  opacity: 1 !important;
+}
+/* ==========================================
+   ATELIER TALYA — FOOTER SQUIGGLE HOVER
+   ========================================== */
+
+/* Footer links only */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link {
+  position: relative !important;
+  display: inline-block !important;
+  width: fit-content !important;
+
+  text-decoration: none !important;
+  border-bottom: none !important;
+
+  background-image: none !important;
+  padding-bottom: 5px !important;
+}
+
+/* Pink squiggle on hover */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:hover,
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:focus-visible {
+  text-decoration: none !important;
+  border-bottom: none !important;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6' viewBox='0 0 24 6'%3E%3Cpath d='M0 3 Q3 0 6 3 T12 3 T18 3 T24 3' fill='none' stroke='%23F5B8D9' stroke-width='1.8'/%3E%3C/svg%3E") !important;
+
+  background-repeat: repeat-x !important;
+  background-size: 24px 6px !important;
+  background-position: left bottom !important;
+}
+/* ==========================================
+   ATELIER TALYA — REMOVE DOUBLE UNDERLINE
+   ========================================== */
+
+html body #tile-footer-6Y7hPt footer a.ins-tile__link,
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:hover,
+html body #tile-footer-6Y7hPt footer a.ins-tile__link:focus-visible {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Disable Ecwid's original underline pseudo-elements */
+html body #tile-footer-6Y7hPt footer a.ins-tile__link::before,
+html body #tile-footer-6Y7hPt footer a.ins-tile__link::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ==========================================
+   ATELIER TALYA — FOOTER BOTTOM BAR
+   ========================================== */
+
+html body #tile-footer-6Y7hPt footer
+.ins-tile--overlay-part {
+  background-color: #959CCA !important;
+}
+
+html body #tile-footer-6Y7hPt footer
+.ins-tile--overlay-part .section__container {
+  background-color: #959CCA !important;
+}
+/* ==========================================
+   ATELIER TALYA — MOBILE ABOUT HEADING
+   ========================================== */
+
+@media (max-width: 767px) {
+
+  html body #tile-call-to-action-jjqj34
+  .ins-tile__title {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  html body #tile-call-to-action-jjqj34
+  .ins-tile__title span {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
+/* ATELIER TALYA — RESPONSIVE HEADER ICONS */
+
+@media screen and (max-width: 1100px) {
+
+  .ins-header__icons {
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+  }
+
+  .ins-header__icon--burger {
+    order: -1 !important;
+  }
+
+  .ins-header__icon--favorites,
+  .ins-header__icon--wishlist {
+    display: flex !important;
+  }
+}
+
+/* ATELIER TALYA — MOBILE HAMBURGER */
+
+@media screen and (max-width: 699px) {
+
+  .ins-header {
+    position: relative !important;
+  }
+
+  /* Keep hamburger in the header icon row */
+  .ins-header__icon--burger {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+    z-index: 20 !important;
+  }
+
+  /* Hide original hamburger artwork */
+  .ins-header__icon--burger svg {
+    display: none !important;
+  }
+
+  /* Create three white lines */
+  .ins-header__icon--burger::before {
+    content: "" !important;
+    display: block !important;
+    width: 24px !important;
+    height: 16px !important;
+    background: linear-gradient(
+      to bottom,
+      #FFFFFF 0px,
+      #FFFFFF 2px,
+      transparent 2px,
+      transparent 7px,
+      #FFFFFF 7px,
+      #FFFFFF 9px,
+      transparent 9px,
+      transparent 14px,
+      #FFFFFF 14px,
+      #FFFFFF 16px
+    ) !important;
+  }
+}
+
+
+/* ATELIER TALYA — MOBILE HAMBURGER CENTRING */
+
+@media screen and (max-width: 699px) {
+
+  /* Position relative to the full header */
+  html body .ins-header__row {
+    position: relative !important;
+  }
+
+  /* Centre the hamburger within the full header */
+  html body .ins-header__icons
+  .ins-header__icon--burger {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    margin: 0 !important;
+    z-index: 20 !important;
+  }
+
+}
+
+/* ATELIER TALYA — DESKTOP HEADER RESPONSIVE FIX */
+
+/* Compact desktop and tablet */
+@media screen and (min-width: 700px) and (max-width: 1199px) {
+
+  /* Establish one positioning reference */
+  .ins-header__row {
+    position: relative !important;
+  }
+
+  /* Hide desktop navigation */
+  .ins-header__menu,
+  .ins-header__nav,
+  .ins-header__navigation,
+  .ins-header__links {
+    display: none !important;
+  }
+
+  /* Preserve shopping icons on the right */
+  .ins-header__icons {
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+    position: static !important;
+  }
+
+  /* Centre hamburger independently of icon group */
+  .ins-header__icon--burger {
+    display: flex !important;
+    position: absolute !important;
+    left: 50% !important;
+    right: auto !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    margin: 0 !important;
+    z-index: 30 !important;
+    order: 0 !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  /* Hide original hamburger graphic */
+  .ins-header__icon--burger svg {
+    display: none !important;
+  }
+
+  /* Three-line hamburger */
+  .ins-header__icon--burger::before {
+    content: "" !important;
+    display: block !important;
+    width: 24px !important;
+    height: 16px !important;
+    background: linear-gradient(
+      to bottom,
+      white 0px 2px,
+      transparent 2px 7px,
+      white 7px 9px,
+      transparent 9px 14px,
+      white 14px 16px
+    ) !important;
+  }
+}
+/* ATELIER TALYA — RESPONSIVE HAMBURGER VISIBILITY */
+
+@media screen and (min-width: 700px) and (max-width: 1700px) {
+
+  html body .ins-header__icon--burger {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+}
+
+/* HIDE EXTRA HAMBURGER ON FULL DESKTOP */
+@media screen and (min-width: 1200px) {
+  html body .ins-header__icon--burger {
+    display: none !important;
+  }
+}
+
+/* HIDE DUPLICATE FAVORITES IN HAMBURGER MENU */
+.ins-header__menu a[href*="favorites"],
+.ins-header__menu a[href*="wishlist"] {
+  display: none !important;
+}
+
+
+/* HIDE FAVORITES IN HAMBURGER MENU ONLY */
+.ins-header__sidebar-menu-link:has(
+  a[title="Favorites"]
+) {
+  display: none !important;
+}
+
+/* ATELIER TALYA — COMPACT DESKTOP MENU SQUIGGLES */
+
+@media screen and (min-width: 769px) and (max-width: 1199px) {
+
+  html body .ins-header__sidebar-menu-link-title {
+    position: relative !important;
+    display: inline-flex !important;
+    width: fit-content !important;
+    padding-bottom: 12px !important;
+    overflow: visible !important;
+  }
+
+  html body .ins-header__sidebar-menu-link-title::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: 9px !important;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10'%3E%3Cpath d='M0 5 Q12.5 0 25 5 T50 5 T75 5 T100 5' fill='none' stroke='%23FBF8F2' stroke-width='3'/%3E%3C/svg%3E") !important;
+    background-repeat: repeat-x !important;
+    background-size: 65px 9px !important;
+
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: opacity 0.2s ease !important;
+  }
+
+  html body .ins-header__sidebar-menu-link:hover
+  .ins-header__sidebar-menu-link-title::after,
+  html body .ins-header__sidebar-menu-link:focus-within
+  .ins-header__sidebar-menu-link-title::after {
+    opacity: 1 !important;
+  }
+}
+
+/* ATELIER TALYA — PRODUCT PAGE BREADCRUMBS */
+
+html body .ec-store .breadcrumbs,
+html body .ec-store .breadcrumbs a,
+html body .ec-store .breadcrumbs span,
+html body .ec-store .ec-breadcrumbs,
+html body .ec-store .ec-breadcrumbs a {
+  color: #1C1A49 !important;
+}
+
+/* Hover: subtle fade, no colour change */
+html body .ec-store .breadcrumbs a:hover,
+html body .ec-store .ec-breadcrumbs a:hover {
+  color: #1C1A49 !important;
+  opacity: 0.6 !important;
+}
+
+/* ATELIER TALYA — BREADCRUMB SEPARATOR */
+
+html body .ec-store .breadcrumbs *,
+html body .ec-store .ec-breadcrumbs *,
+html body .ec-store .breadcrumbs *::before,
+html body .ec-store .breadcrumbs *::after,
+html body .ec-store .ec-breadcrumbs *::before,
+html body .ec-store .ec-breadcrumbs *::after {
+  color: #1C1A49 !important;
+}
+
+/* ATELIER TALYA — ADD TO BAG BUTTON */
+
+html body .ec-store .details-product-purchase__add-to-bag .form-control__button,
+html body .ec-store .product-details__add-to-bag-button,
+html body .ec-store .form-control__button--primary {
+  background: #E73AD0 !important;
+  background-color: #E73AD0 !important;
+  color: #FFFFFF !important;
+  border-color: #E73AD0 !important;
+}
+
+
+/* ATELIER TALYA — PRODUCT OPTION HEADINGS */
+
+html body .ec-store .product-details__product-options .form-control__title,
+html body .ec-store .product-details__product-options .form-control__label,
+html body .ec-store .details-product-option__title,
+html body .ec-store .details-product-purchase__options-title,
+html body .ec-store .details-product-attributes__title {
+  color: #1C1A49 !important;
+}
+
+
+/* =========================================
+   TAGLINE TYPOGRAPHY
+   COLOUR CONTROLLED BY ECWID EDITOR
+========================================= */
+
+.ins-tile__tagline p {
+  font-family: 'Jane Austen', cursive !important;
+  font-weight: 400 !important;
+  font-size: 52px !important;
+  line-height: 1.2 !important;
+
+  /* Colour controlled by Ecwid */
+  color: inherit !important;
+}
+
+
+
+
+/* ATELIER TALYA — ARCHIVE ILLUSTRATION */
+
+@media screen and (min-width: 900px) {
+  .ins-tile--cover.ins-tile--collage-left .ins-tile__background {
+    width: 28% !important;
+    margin-left: 72% !important;
+    background-size: contain !important;
+    background-position: center right !important;
+    background-repeat: no-repeat !important;
+  }
+}
+
+/* ARCHIVE — PREVENT IMAGE CROPPING */
+
+@media screen and (min-width: 900px) {
+  .ins-tile--cover.ins-tile--collage-left .ins-tile__background img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+}
+/* ATELIER TALYA — ARCHIVE ILLUSTRATION ONLY */
+
+@media (min-width: 900px) {
+  .ins-tile--cover:has(.ins-tile__tagline) .ins-tile__background .ins-tile__image {
+    background-size: contain !important;
+    background-position: center right !important;
+    background-repeat: no-repeat !important;
+  }
+}
+/* THE ARCHIVE — MOBILE LAYOUT */
+
+@media screen and (max-width: 899px) {
+
+  /* Stack all elements vertically */
+  #tile-cover-bnfAaS .grid-container-item > .flex {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+    height: auto !important;
+    justify-content: flex-start !important;
+  }
+
+  /* 1. ILLUSTRATION FIRST */
+  #tile-cover-bnfAaS .ins-tile__background {
+    order: -1 !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: 300px !important;
+    margin: 0 0 20px !important;
+    z-index: 0 !important;
+  }
+
+  #tile-cover-bnfAaS .ins-tile__image {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* 2. THE ARCHIVE */
+  #tile-cover-bnfAaS .ins-tile__tagline {
+    order: 1 !important;
+    position: relative !important;
+  }
+
+    /* 3. TALYA'S TREASURE TROVE */
+  #tile-cover-bnfAaS .ins-tile__headline {
+    order: 2 !important;
+    position: relative !important;
+  }
+
+} /* CLOSE THE FIRST MOBILE MEDIA QUERY */
+
+/* THE ARCHIVE — MOBILE LAYOUT ONLY */
+
+@media screen and (max-width: 899px) {
+
+  #tile-cover-bnfAa5 .grid-container-item > .flex {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  /* Illustration above The Archive */
+  #tile-cover-bnfAa5 .ins-tile__background {
+    order: -1 !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: 300px !important;
+    margin-bottom: 20px !important;
+    z-index: 0 !important;
+  }
+
+  #tile-cover-bnfAa5 .ins-tile__image {
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* The Archive tagline */
+  #tile-cover-bnfAa5 .ins-tile__tagline {
+    order: 1 !important;
+  }
+
+  /* Main title */
+  #tile-cover-bnfAa5 .ins-tile__headline {
+    order: 2 !important;
+  }
+
+  /* Description */
+  #tile-cover-bnfAa5 .ins-tile__footer {
+    order: 3 !important;
+  }
+
+  #tile-cover-bnfAa5 .ins-tile__spacer {
+    display: none !important;
+  }
+}
+/* THE ARCHIVE — MOBILE TITLE ALIGNMENT */
+
+@media screen and (max-width: 899px) {
+
+  #tile-cover-bnfAa5 .ins-tile__headline {
+    font-size: clamp(28px, 7vw, 42px) !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+
+    width: calc(100% - 48px) !important;
+    max-width: 100% !important;
+    margin: 20px auto 30px !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+    overflow-wrap: normal !important;
+  }
+
+}
+
+/* THE ARCHIVE — REMOVE DIVIDER ONLY */
+
+html body #tile-cover-bnfAa5 {
+  border-bottom: 0 !important;
+  border-image: none !important;
+  background-image: none !important;
+}
+
+html body #tile-cover-bnfAa5::before,
+html body #tile-cover-bnfAa5::after {
+  border-bottom: 0 !important;
+  border-image: none !important;
+  background-image: none !important;
+}
+/* REMOVE STRIPED DIVIDER — THE ARCHIVE ONLY */
+
+html body section#tile-cover-bnfAa5 {
+  border: 0 !important;
+  border-bottom: 0 !important;
+  border-image: none !important;
+  background-image: none !important;
+  background-color: #FBF8F2 !important;
+}
+
+
+/* ==========================================
+   ATELIER TALYA — SOLD ONE-OF-A-KIND PIECES
+   ORIGINAL + DUPLICATE
+   ========================================== */
+
+/* JANE AUSTEN — MOBILE + DESKTOP */
+
+html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) h2.ins-tile__title,
+html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) h2.ins-tile__title span {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+  color: #1C1A49 !important;
+}
+
+/* LEFT ALIGNMENT — DESKTOP ONLY */
+
+@media screen and (min-width: 900px) {
+
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .section__content {
+    text-align: left !important;
+    justify-items: start !important;
+  }
+
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) h2.ins-tile__title,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .ins-tile__description,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .ins-tile__description * {
+    text-align: left !important;
+  }
+
+}
+
+/* MOBILE — CENTRE ALIGNMENT */
+
+@media screen and (max-width: 899px) {
+
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .section__content,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) h2.ins-tile__title,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) h2.ins-tile__title span,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .ins-tile__description,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .ins-tile__description * {
+    text-align: center !important;
+  }
+
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) h2.ins-tile__title,
+  html body :is(#tile-text-WasG3r, #tile-text-wm5oFB) .ins-tile__description {
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — PROMO SLIDERS
+   SQUARE IMAGES — MOBILE ONLY
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+  .ins-tile__slide-image {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    overflow: hidden !important;
+  }
+
+  .ins-tile__slide-image picture,
+  .ins-tile__slide-image .ins-picture {
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+  }
+
+  .ins-tile__slide-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — MOBILE PROMO SLIDERS
+   INDICATORS DIRECTLY BELOW IMAGES
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+  .ins-tile__slider-dashes {
+    position: absolute !important;
+    top: calc(100vw - 16px) !important;
+    bottom: auto !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    margin: 0 !important;
+    z-index: 10 !important;
+  }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — MOBILE SLIDER HEIGHT
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+  .ins-tile__slider-wrapper,
+  .ins-tile__slider-items,
+  .ins-tile__slider-item {
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 1 / 1 !important;
+  }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — REUSABLE TEXT SECTIONS
+   ORIGINAL + ALL FUTURE DUPLICATES
+   ========================================== */
+
+/* JANE AUSTEN HEADINGS — ALL SCREEN SIZES */
+
+html body section.ins-tile--text h2.ins-tile__title,
+html body section.ins-tile--text h2.ins-tile__title span {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+  color: #1C1A49 !important;
+}
+
+/* CLOTHER BODY TEXT */
+
+html body section.ins-tile--text .ins-tile__description,
+html body section.ins-tile--text .ins-tile__description * {
+  font-family: "Clother", sans-serif !important;
+  color: #1C1A49 !important;
+}
+
+/* DESKTOP — LEFT ALIGNMENT */
+
+@media screen and (min-width: 900px) {
+
+  html body section.ins-tile--text .section__content {
+    text-align: left !important;
+    justify-items: start !important;
+  }
+
+  html body section.ins-tile--text h2.ins-tile__title,
+  html body section.ins-tile--text .ins-tile__description,
+  html body section.ins-tile--text .ins-tile__description * {
+    text-align: left !important;
+  }
+
+}
+
+/* MOBILE — CENTRE ALIGNMENT */
+
+@media screen and (max-width: 899px) {
+
+  html body section.ins-tile--text .section__content,
+  html body section.ins-tile--text h2.ins-tile__title,
+  html body section.ins-tile--text h2.ins-tile__title span,
+  html body section.ins-tile--text .ins-tile__description,
+  html body section.ins-tile--text .ins-tile__description * {
+    text-align: center !important;
+  }
+
+  html body section.ins-tile--text h2.ins-tile__title,
+  html body section.ins-tile--text .ins-tile__description {
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+}
+/* ATELIER TALYA — SPOTTED SOMETHING YOU LOVE?
+   JANE AUSTEN HEADING — MOBILE + DESKTOP */
+
+html body .ins-tile__body-inner h2.ins-tile__title,
+html body .ins-tile__body-inner h2.ins-tile__title span {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+}
+
+
+/* ==========================================
+   ATELIER TALYA — OUR STORY PAGE
+   MOBILE CENTRE ALIGNMENT ONLY
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+  /* Centre text across the Our Story page */
+  html body:has(#tile-cover-eaU9Kq)
+  section[id^="tile-"]:not([id^="tile-header-"]):not([id^="tile-footer-"])
+  :is(
+    .ins-tile__tagline,
+    .ins-tile__headline,
+    .ins-tile__title,
+    .ins-tile__description,
+    .ins-tile__footer,
+    .ins-tile__format,
+    h1, h2, h3, p
+  ) {
+    text-align: center !important;
+  }
+
+  /* Centre content containers */
+  html body:has(#tile-cover-eaU9Kq)
+  section[id^="tile-"]:not([id^="tile-header-"]):not([id^="tile-footer-"])
+  .section__content {
+    justify-items: center !important;
+  }
+
+  /* Centre buttons */
+  html body:has(#tile-cover-eaU9Kq)
+  section[id^="tile-"] .ins-button-wrap {
+    justify-content: center !important;
+  }
+
+}
+/* ATELIER TALYA — OUR STORY
+   DESKTOP COVER HEIGHT FIX */
+
+@media screen and (min-width: 900px) {
+
+  html body section:has(.ins-tile__headline)
+  [class*="min-h-"][class*="720px"] {
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+}
+/* ATELIER TALYA — JEWELLERY CARE
+   CENTRE TEXT — DESKTOP + MOBILE */
+
+html body section.ins-tile--text h2.ins-tile__title,
+html body section.ins-tile--text h2.ins-tile__title *,
+html body section.ins-tile--text .ins-tile__description,
+html body section.ins-tile--text .ins-tile__description * {
+  text-align: center !important;
+}
+/* ATELIER TALYA — DISCLAIMER HEADINGS */
+/* Archivo Black — desktop and mobile */
+
+html body section.ins-tile--text:has(
+  h2.ins-tile__title span
+) h2.ins-tile__title,
+html body section.ins-tile--text:has(
+  h2.ins-tile__title span
+) h2.ins-tile__title span {
+  font-family: "Archivo Black", sans-serif !important;
+  font-weight: 400 !important;
+}
+
+/* ATELIER TALYA — FOOTER CONTACT INFO SLOGAN */
+
+html body .max-w-\[320px\] .uppercase.truncate {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+}
+/* ATELIER TALYA — FOOTER SLOGAN SIZE ONLY */
+
+html body .max-w-\[320px\] .uppercase.truncate {
+  font-size: 32px !important;
+  line-height: 1.3 !important;
+}
+/* ATELIER TALYA — FOOTER SLOGAN FIX */
+
+html body .max-w-\[320px\] .uppercase.truncate {
+  font-size: 32px !important;
+  line-height: 1.3 !important;
+
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+
+  max-width: none !important;
+}
+
+
+/* =========================================
+   ATELIER TALYA — DESKTOP DROPDOWNS
+   ========================================= */
+
+@media screen and (min-width: 1200px) {
+
+  /* MAIN DROPDOWN SHAPE */
+  html body .ins-header__dropdown {
+    position: fixed !important;
+    top: 115px !important;
+    right: auto !important;
+    transform: none !important;
+
+    width: 350px !important;
+    min-width: 350px !important;
+
+    background: #EA73D1 !important;
+    background-image: none !important;
+
+    border: none !important;
+    border-radius: 45px !important;
+    box-shadow: none !important;
+
+    padding: 15px !important;
+    overflow: hidden !important;
+    z-index: 999999 !important;
+  }
+
+  /* REMOVE NAVY INNER BACKGROUND */
+  html body .ins-header__dropdown *,
+  html body .ins-header__dropdown *::before,
+  html body .ins-header__dropdown *::after {
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+  }
+
+  /* CREAM TEXT */
+  html body .ins-header__dropdown a,
+  html body .ins-header__dropdown a *,
+  html body .ins-header__dropdown span {
+    color: #FBF8F2 !important;
+    -webkit-text-fill-color: #FBF8F2 !important;
+  }
+
+  /* KEEP TEXT INSIDE PANEL */
+  html body .ins-header__dropdown a {
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  /* KEEP DROPDOWN ABOVE HEADER WAVE */
+  html body .ins-header__wrap,
+  html body .ins-header__inner,
+  html body .ins-header__row {
+    overflow: visible !important;
+  }
+
+  html body .ins-header__wrap {
+    position: relative !important;
+    z-index: 100 !important;
+    isolation: isolate !important;
+  }
+
+  html body .ins-header__wrap::before,
+  html body .ins-header__wrap::after {
+    z-index: -1 !important;
+    pointer-events: none !important;
+  }
+
+  /* SHOP THE ATELIER DROPDOWN */
+  html body .ins-header__dropdown--1-col {
+    left: 22% !important;
+  }
+
+}
+
+/* ATELIER TALYA — BESPOKE DROPDOWN ONLY */
+
+@media screen and (min-width: 1200px) {
+
+  html body .ins-header__dropdown--1-col:has(
+    a[href*="old-gold"]
+  ) {
+    left: 72% !important;
+  }
+
+}
+
+
+/* ATELIER TALYA — BESPOKE POSITION ONLY */
+
+@media screen and (min-width: 1200px) {
+
+  html body .ins-header__dropdown--1-col:has(
+    a[aria-label*="OLD GOLD"],
+    a[aria-label*="NEW GOLD"],
+    a[title*="OLD GOLD"],
+    a[title*="NEW GOLD"]
+  ) {
+    left: 72% !important;
+  }
+
+}
+
+
+/* ATELIER TALYA — ALL PRODUCT PAGE ARROWS */
+
+@media screen {
+
+  /* Remove the outline and background */
+  html body .ec-store .product-details__navigation a {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+  }
+
+  /* Navy arrows */
+  html body .ec-store .product-details__navigation a svg,
+  html body .ec-store .product-details__navigation a svg * {
+    fill: #1C1A49 !important;
+    stroke: #1C1A49 !important;
+  }
+
+  /* Remove outline on hover */
+  html body .ec-store .product-details__navigation a:hover,
+  html body .ec-store .product-details__navigation a:focus {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+/* REMOVE PRODUCT NAVIGATION OVAL BORDER */
+
+html body .ec-store .product-details__navigation {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+html body .ec-store .product-details__navigation::before,
+html body .ec-store .product-details__navigation::after {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+html body .ec-store .product-details__navigation a {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ATELIER TALYA — ALL CATEGORY PAGE HEADINGS */
+/* Jane Austen — Desktop & Mobile */
+
+html body .ec-store .ec-page-title h1.page-title__name,
+html body .ec-store .ec-page-title h1.page-title__name * {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+}
+
+/* ATELIER TALYA — CUSTOM MY ACCOUNT ICON */
+/* All Ecwid pages — Desktop + Mobile */
+
+html body .ec-store .footer__link--my-account .svg-icon,
+html body .ec-store .footer__link--my-account .svg-icon svg {
+  visibility: hidden !important;
+}
+
+html body .ec-store .footer__link--my-account .svg-icon {
+  position: relative !important;
+  display: inline-block !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+html body .ec-store .footer__link--my-account .svg-icon::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  visibility: visible !important;
+
+  background-image: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/MY%20ACCOUNT.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: contain !important;
+}
+
+/* ATELIER TALYA — MY ACCOUNT ICON ABOVE TEXT */
+
+html body .ec-store .footer__link--my-account {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  text-align: center !important;
+}
+
+html body .ec-store .footer__link--my-account .svg-icon {
+  flex-shrink: 0 !important;
+  margin: 0 auto !important;
+}
+
+/* ATELIER TALYA — CUSTOM TRACK ORDERS ICON */
+/* All pages — Desktop + Mobile */
+
+html body .ec-store .footer__link--track-order {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  text-align: center !important;
+}
+
+html body .ec-store .footer__link--track-order .svg-icon {
+  position: relative !important;
+  display: inline-block !important;
+  width: 24px !important;
+  height: 24px !important;
+  flex-shrink: 0 !important;
+  margin: 0 auto !important;
+}
+
+html body .ec-store .footer__link--track-order .svg-icon svg {
+  visibility: hidden !important;
+}
+
+html body .ec-store .footer__link--track-order .svg-icon::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+
+  background-image: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/TRACK%20SHIPPING.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: contain !important;
+}
+
+/* ATELIER TALYA — CUSTOM FAVORITES ICON */
+/* Desktop + Mobile — All Product Pages */
+
+html body .ec-store a.footer__link--favorites {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  text-align: center !important;
+}
+
+html body .ec-store a.footer__link--favorites > .svg-icon {
+  position: relative !important;
+  display: flex !important;
+  width: 24px !important;
+  height: 24px !important;
+  margin: 0 auto !important;
+  background: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/WISHLIST.svg") center / contain no-repeat !important;
+}
+
+html body .ec-store a.footer__link--favorites > .svg-icon svg {
+  opacity: 0 !important;
+}
+
+/* ATELIER TALYA — CUSTOM SHOPPING BAG ICON */
+/* All Pages — Desktop + Mobile */
+
+html body .ec-store a.footer__link--shopping-cart {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  text-align: center !important;
+}
+
+html body .ec-store a.footer__link--shopping-cart > .svg-icon {
+  position: relative !important;
+  display: flex !important;
+  width: 24px !important;
+  height: 24px !important;
+  flex-shrink: 0 !important;
+  margin: 0 auto !important;
+
+  background: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/CART.svg") center / contain no-repeat !important;
+}
+
+html body .ec-store a.footer__link--shopping-cart > .svg-icon svg {
+  opacity: 0 !important;
+}
+
+/* ATELIER TALYA — PRODUCT DETAILS DROPDOWN */
+/* Navy heading + arrow — Desktop & Mobile */
+
+html body .ec-store .product-details .collapsible-section__title {
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+}
+
+html body .ec-store .product-details .collapsible-section__icon,
+html body .ec-store .product-details .collapsible-section__icon svg {
+  color: #1C1A49 !important;
+  fill: #1C1A49 !important;
+  stroke: #1C1A49 !important;
+}
+
+/* ATELIER TALYA — CATEGORY PAGE BREADCRUMBS */
+/* Breadcrumbs ABOVE title — Desktop & Mobile */
+
+html body .ec-store .ec-page-title {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+html body .ec-store .ec-page-title .ec-breadcrumbs {
+  order: -1 !important;
+  margin-bottom: 12px !important;
+}
+
+html body .ec-store .ec-page-title .page-title__name {
+  order: 0 !important;
+}
+
+/* ATELIER TALYA — ALL CATEGORY DESCRIPTIONS */
+/* Navy body text — Desktop & Mobile */
+
+html body #ecwid-products .ec-store .grid__description,
+html body #ecwid-products .ec-store .grid__description p,
+html body #ecwid-products .ec-store .grid__description-inner,
+html body #ecwid-products .ec-store .grid__description-inner p {
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+}
+
+/* ATELIER TALYA — ALL CATEGORY BODY TEXT */
+/* Navy description text — Desktop + Mobile */
+
+html body #ecwid_body #ecwid-products .ec-store .grid__description .grid__description-inner p,
+html body #ecwid_body #ecwid-products .ec-store .grid__description .grid__description-inner p *,
+html body .ec-store .ec-grid .grid__description-inner p {
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+}
+
+/* ATELIER TALYA — CATEGORY SORT BY DROPDOWN */
+/* Navy text and arrows — Desktop + Mobile */
+
+html body .ec-store .grid__sort,
+html body .ec-store .grid__sort label,
+html body .ec-store .grid__sort .form-control__select-text,
+html body .ec-store .grid__sort .form-control__select-text *,
+html body .ec-store .grid__sort select {
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+}
+
+/* Dropdown arrow */
+html body .ec-store .grid__sort .form-control__arrow,
+html body .ec-store .grid__sort .form-control__arrow svg {
+  color: #1C1A49 !important;
+  fill: #1C1A49 !important;
+  stroke: #1C1A49 !important;
+}
+
+/* Dropdown menu options */
+html body .ec-store .grid__sort select option {
+  color: #1C1A49 !important;
+}
+
+/* ATELIER TALYA — THE ARCHIVE */
+/* DESKTOP ONLY — REDUCE TOP & BOTTOM SPACING */
+
+@media screen and (min-width: 1200px) {
+
+  html body section#tile-cover-bnfAa5
+  [class*="lg:py-"] {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+  }
+
+  html body section#tile-cover-bnfAa5
+  .grid-layout-with-bleed {
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+}
+
+/* ATELIER TALYA — THE ARCHIVE + OUR STORY */
+/* MATCHING DESKTOP SPACING AND IMAGE SIZING */
+
+@media screen and (min-width: 900px) {
+
+  /* Both cover sections */
+  html body #tile-cover-bnfAa5,
+  html body #tile-cover-rUzg4V {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  /* Matching spacing and vertical alignment */
+  html body #tile-cover-bnfAa5 .grid-container-item .flex,
+  html body #tile-cover-rUzg4V .grid-container-item .flex {
+    height: auto !important;
+    min-height: 0 !important;
+    transform: none !important;
+    justify-content: center !important;
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+  }
+
+  /* Matching illustration sizing */
+  html body #tile-cover-bnfAa5 picture,
+  html body #tile-cover-rUzg4V picture {
+    height: 360px !important;
+    max-height: 360px !important;
+    background-size: auto 90% !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+  }
+
+}
+
+/* THE ARCHIVE — NEW GOLD, NEW STORIES */
+/* DESKTOP ALIGNMENT + JANE AUSTEN FONT */
+
+/* FONT — DESKTOP + MOBILE */
+html body section#tile-text-SnxUEq h2.ins-tile__title,
+html body section#tile-text-SnxUEq h2.ins-tile__title span {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* ALIGNMENT — DESKTOP ONLY */
+@media screen and (min-width: 900px) {
+
+  html body section#tile-text-SnxUEq h2.ins-tile__title,
+  html body section#tile-text-SnxUEq h2.ins-tile__title span {
+    text-align: left !important;
+  }
+
+  html body section#tile-text-SnxUEq .ins-tile__description,
+  html body section#tile-text-SnxUEq .ins-tile__description * {
+    text-align: left !important;
+  }
+
+}
+/* THE ARCHIVE — OLD GOLD, NEW STORIES */
+/* JANE AUSTEN — DESKTOP + MOBILE */
+
+html body section.ins-tile--text:has(
+  h2.ins-tile__title span
+) h2.ins-tile__title:has(span) {
+  /* Targeted rule to follow once section ID is confirmed */
+}
+
+/* ==========================================
+   THE ARCHIVE — OLD GOLD, NEW STORIES
+   ========================================== */
+
+/* JANE AUSTEN — DESKTOP + MOBILE */
+
+html body section#tile-text-WJaggC h2.ins-tile__title,
+html body section#tile-text-WJaggC h2.ins-tile__title span {
+  font-family: "Jane Austen", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* DESKTOP — LEFT ALIGNMENT */
+
+@media screen and (min-width: 900px) {
+
+  html body section#tile-text-WJaggC
+  .section__content {
+    text-align: left !important;
+  }
+
+  html body section#tile-text-WJaggC
+  h2.ins-tile__title,
+  html body section#tile-text-WJaggC
+  h2.ins-tile__title span {
+    text-align: left !important;
+  }
+
+  html body section#tile-text-WJaggC
+  .ins-tile__description,
+  html body section#tile-text-WJaggC
+  .ins-tile__description * {
+    text-align: left !important;
+  }
+
+}
+
+/* THE ARCHIVE — TOP JEWELLERY IMAGE */
+/* MOBILE ONLY — MATCH HOMEPAGE HEIGHT */
+
+@media screen and (max-width: 899px) {
+
+  html body section#tile-cover-Grccqb,
+  html body section#tile-cover-Grccqb
+  .grid-layout-with-bleed {
+    height: 400px !important;
+    min-height: 0 !important;
+    max-height: 400px !important;
+  }
+
+  html body section#tile-cover-Grccqb
+  .grid-container-item:not(.absolute) {
+    height: 400px !important;
+    min-height: 0 !important;
+    max-height: 400px !important;
+  }
+
+  /* Keep image contained within cover */
+  html body section#tile-cover-Grccqb
+  .grid-layout-with-bleed {
+    overflow: hidden !important;
+  }
+
+}
+
+
+/* =========================================
+   ATELIER TALYA — HOMEPAGE MOBILE COVER
+   ========================================= */
+
+@media screen and (max-width: 899px) {
+
+  /* 1. COVER HEIGHT — 400PX */
+
+  html body section#tile-cover-RRKvfU,
+  html body section#tile-cover-RRKvfU
+  .grid-layout-with-bleed,
+  html body section#tile-cover-RRKvfU
+  .grid-container-item:not(.absolute) {
+    height: 400px !important;
+    min-height: 0 !important;
+    max-height: 400px !important;
+  }
+
+  html body section#tile-cover-RRKvfU {
+    overflow: visible !important;
+    margin-bottom: 0 !important;
+  }
+
+  html body section#tile-cover-RRKvfU
+  .grid-layout-with-bleed {
+    overflow: hidden !important;
+  }
+
+  /* 2. POSITION TEXT NEAR BOTTOM */
+
+  html body section#tile-cover-RRKvfU
+  .grid-container-item:not(.absolute) {
+    padding-top: 0 !important;
+    padding-bottom: 20px !important;
+    justify-content: flex-end !important;
+  }
+
+  /* 3. WELCOME TO — JANE AUSTEN */
+
+  html body section#tile-cover-RRKvfU
+  .grid-container-item span {
+    font-family: "Jane Austen", cursive !important;
+    font-weight: 400 !important;
+    transform: translateY(-65px) !important;
+  }
+
+  /* 4. THE TALYAVERSE — ARCHIVO BLACK */
+
+  html body section#tile-cover-RRKvfU
+  .grid-container-item p {
+    font-family: "Archivo Black", sans-serif !important;
+    transform: translateY(-15px) !important;
+  }
+
+  /* 5. RESTORE DIVIDER AFTER COVER */
+
+  html body section#tile-cover-RRKvfU
+  + section {
+    border-top: 60px solid transparent !important;
+    border-image: none !important;
+  }
+
+  html body section#tile-cover-RRKvfU
+  + section::before {
+    content: "" !important;
+    display: block !important;
+    height: 60px !important;
+    width: 100% !important;
+    position: absolute !important;
+    top: -60px !important;
+    left: 0 !important;
+    background:
+      linear-gradient(#CEDB67, #CEDB67)
+      top / 100% 30px no-repeat,
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0px,
+        #9BA2CF 32px,
+        #CBE6E9 32px,
+        #CBE6E9 64px
+      ) bottom / 100% 30px no-repeat !important;
+    pointer-events: none !important;
+    z-index: 5 !important;
+  }
+
+}
+
+/* THE ARCHIVE — RESTORE MOBILE DIVIDER */
+
+@media screen and (max-width: 899px) {
+
+  html body section#tile-cover-Grccqb {
+    overflow: visible !important;
+    margin-bottom: 0 !important;
+  }
+
+  html body section#tile-cover-Grccqb
+  .grid-layout-with-bleed {
+    overflow: hidden !important;
+  }
+
+  /* Divider between Archive cover and next section */
+  html body section#tile-cover-Grccqb + section {
+    position: relative !important;
+    border-top: 60px solid transparent !important;
+    border-image: none !important;
+  }
+
+  html body section#tile-cover-Grccqb + section::before {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    top: -60px !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 60px !important;
+    background:
+      linear-gradient(#CEDB67, #CEDB67)
+        top / 100% 30px no-repeat,
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0px,
+        #9BA2CF 32px,
+        #CBE6E9 32px,
+        #CBE6E9 64px
+      ) bottom / 100% 30px no-repeat !important;
+    z-index: 5 !important;
+    pointer-events: none !important;
+  }
+
+}
+
+/* ATELIER TALYA — OUR STORY */
+/* MATCH THE ARCHIVE MOBILE COVER LAYOUT */
+
+@media screen and (max-width: 899px) {
+
+  /* Match Archive's vertical layout */
+  html body #tile-cover-rUzg4V
+  .grid-container-item > .flex {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+    height: auto !important;
+    justify-content: flex-start !important;
+  }
+
+  /* Illustration first — same as Archive */
+  html body #tile-cover-rUzg4V
+  .ins-tile__background {
+    order: -1 !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: 300px !important;
+    margin: 0 0 20px !important;
+    z-index: 0 !important;
+  }
+
+  /* Show the complete Ecwid-selected image */
+  html body #tile-cover-rUzg4V
+  .ins-tile__image,
+  html body #tile-cover-rUzg4V
+  .ins-tile__image picture {
+    width: 100% !important;
+    height: 100% !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  html body #tile-cover-rUzg4V
+  .ins-tile__image img {
+    object-fit: contain !important;
+  }
+
+  /* Tagline below illustration */
+  html body #tile-cover-rUzg4V
+  .ins-tile__tagline {
+    order: 1 !important;
+    position: relative !important;
+  }
+
+  /* Main title */
+  html body #tile-cover-rUzg4V
+  .ins-tile__headline {
+    order: 2 !important;
+    position: relative !important;
+    font-size: clamp(28px, 7vw, 42px) !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+    width: calc(100% - 48px) !important;
+    max-width: 100% !important;
+    margin: 20px auto 30px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Description below title */
+  html body #tile-cover-rUzg4V
+  .ins-tile__footer {
+    order: 3 !important;
+  }
+
+  /* Remove unnecessary spacer */
+  html body #tile-cover-rUzg4V
+  .ins-tile__spacer {
+    display: none !important;
+  }
+
+}
+
+/* ARCHIVE + OUR STORY — MOBILE DESCRIPTION POSITION */
+
+@media screen and (max-width: 899px) {
+
+  html body #tile-cover-bnfAa5 .ins-tile__footer,
+  html body #tile-cover-rUzg4V .ins-tile__footer {
+    position: relative !important;
+    top: -35px !important;
+  }
+
+}
+
+
+/* ATELIER TALYA — OUR STORY COVER */
+/* MOBILE ONLY — CENTRE TEXT ALIGNMENT */
+
+@media screen and (max-width: 899px) {
+
+  html body #tile-cover-rUzg4V .ins-tile__tagline,
+  html body #tile-cover-rUzg4V .ins-tile__tagline *,
+  html body #tile-cover-rUzg4V .ins-tile__headline,
+  html body #tile-cover-rUzg4V .ins-tile__headline *,
+  html body #tile-cover-rUzg4V .ins-tile__footer,
+  html body #tile-cover-rUzg4V .ins-tile__footer * {
+    text-align: center !important;
+  }
+
+}
+
+/* ATELIER TALYA — FAQs COVER */
+/* MATCH ARCHIVE + OUR STORY SPACING */
+
+/* DESKTOP */
+@media screen and (min-width: 900px) {
+
+  html body #tile-cover-VJie3n {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  html body #tile-cover-VJie3n
+  .grid-container-item .flex {
+    height: auto !important;
+    min-height: 0 !important;
+    transform: none !important;
+    justify-content: center !important;
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
+  }
+
+  /* Illustration */
+  html body #tile-cover-VJie3n picture {
+    height: 360px !important;
+    max-height: 360px !important;
+    background-size: auto 90% !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+  }
+
+}
+
+/* MOBILE */
+@media screen and (max-width: 899px) {
+
+  /* Match vertical layout */
+  html body #tile-cover-VJie3n
+  .grid-container-item > .flex {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    justify-content: flex-start !important;
+  }
+
+  /* Illustration first */
+  html body #tile-cover-VJie3n .ins-tile__background {
+    order: -1 !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: 300px !important;
+    margin: 0 0 20px !important;
+    z-index: 0 !important;
+  }
+
+  html body #tile-cover-VJie3n .ins-tile__image,
+  html body #tile-cover-VJie3n .ins-tile__image picture {
+    width: 100% !important;
+    height: 100% !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* Tagline */
+  html body #tile-cover-VJie3n .ins-tile__tagline {
+    order: 1 !important;
+  }
+
+  /* Heading */
+  html body #tile-cover-VJie3n .ins-tile__headline {
+    order: 2 !important;
+    font-size: clamp(28px, 7vw, 42px) !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+    width: calc(100% - 48px) !important;
+    max-width: 100% !important;
+    margin: 20px auto 30px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Description */
+  html body #tile-cover-VJie3n .ins-tile__footer {
+    order: 3 !important;
+    position: relative !important;
+    top: -35px !important;
+  }
+
+  /* Centre all text */
+  html body #tile-cover-VJie3n .ins-tile__tagline,
+  html body #tile-cover-VJie3n .ins-tile__tagline *,
+  html body #tile-cover-VJie3n .ins-tile__headline,
+  html body #tile-cover-VJie3n .ins-tile__headline *,
+  html body #tile-cover-VJie3n .ins-tile__footer,
+  html body #tile-cover-VJie3n .ins-tile__footer * {
+    text-align: center !important;
+  }
+
+  /* Hide spacer */
+  html body #tile-cover-VJie3n .ins-tile__spacer {
+    display: none !important;
+  }
+
+}
+
+/* ATELIER TALYA — IMAGE GALLERY DIVIDER */
+/* MOBILE + DESKTOP — GALLERY ONLY */
+
+html body section#tile-image-gallery-jgdXkm {
+  position: relative !important;
+  overflow: visible !important;
+  padding-bottom: 60px !important;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 0 50%,
+      #CC1426 50% 100%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #CBE6E9 0 32px,
+      #9BA2CF 32px 64px
+    ) !important;
+
+  background-size:
+    100% 60px,
+    100% 30px !important;
+
+  background-position:
+    bottom center,
+    center bottom 30px !important;
+
+  background-repeat: no-repeat !important;
+}
+
+/* ATELIER TALYA — FROM THE BENCH */
+/* REPLACE PRODUCT SHOPPING BAG ICONS */
+
+html body #tile-category-products-q9rKWZ
+.ins-tile__product-card .product-card-buy-icon svg {
+  visibility: hidden !important;
+}
+
+html body #tile-category-products-q9rKWZ
+.ins-tile__product-card .product-card-buy-icon {
+  position: relative !important;
+}
+
+html body #tile-category-products-q9rKWZ
+.ins-tile__product-card .product-card-buy-icon::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+
+  background-image: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/CART.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 20px 20px !important;
+
+  pointer-events: none !important;
+}
+
+/* ATELIER TALYA — FEATURED PRODUCTS SHOP NOW */
+/* USE THE COLOUR SELECTED IN ECWID */
+
+html body section#tile-category-products-q9rKWZ
+.ins-tile__footer
+.ins-tile__button--show-all-button
+a.ins-control::before,
+
+html body section#tile-category-products-q9rKWZ
+.ins-tile__footer
+.ins-button-wrap
+a.ins-control::before {
+
+  background-color:
+    var(--show-all-button-color) !important;
+
+}
+
+
+/* ATELIER TALYA — FEATURED PRODUCTS DIVIDER */
+
+html body section#tile-category-products-q9rKWZ {
+  position: relative !important;
+  overflow: visible !important;
+
+  padding-bottom: 60px !important;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 0 30px,
+      #9BA2CF 30px 60px
+    ),
+    repeating-linear-gradient(
+      to right,
+      #EA73D1 0 32px,
+      #CC1725 32px 64px
+    ) !important;
+
+  background-size:
+    100% 60px,
+    100% 30px !important;
+
+  background-position:
+    bottom center,
+    center bottom 30px !important;
+
+  background-repeat: no-repeat !important;
+}
+
+/
+/* FEATURED PRODUCTS DIVIDER — MOBILE ONLY */
+
+@media screen and (max-width: 899px) {
+
+  html body section#tile-category-products-q9rKWZ {
+    padding-bottom: 30px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        #CBE6E9 0 100%
+      ),
+      linear-gradient(
+        to bottom,
+        #CEDB67 0 100%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 32px,
+        #CBE6E9 32px 64px
+      ) !important;
+
+    background-size:
+      100% 10px,
+      100% 10px,
+      100% 10px !important;
+
+    background-position:
+      center bottom 20px,
+      center bottom 10px,
+      center bottom !important;
+
+    background-repeat: no-repeat !important;
+  }
+}
+
+/* FEATURED PRODUCTS DIVIDER — MOBILE ONLY */
+
+@media screen and (max-width: 899px) {
+
+  html body section#tile-category-products-q9rKWZ {
+    padding-bottom: 30px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        #CBE6E9 0 100%
+      ),
+      linear-gradient(
+        to bottom,
+        #CEDB67 0 100%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 32px,
+        #CBE6E9 32px 64px
+      ) !important;
+
+    background-size:
+      100% 10px,
+      100% 10px,
+      100% 10px !important;
+
+    background-position:
+      center bottom 20px,
+      center bottom 10px,
+      center bottom !important;
+
+    background-repeat: no-repeat !important;
+  }
+}
+
+/* ARCHIVE GALLERY — MOBILE ONLY */
+@media screen and (max-width: 899px) {
+
+  /* Centre the button's grid column */
+  html body section:has(button.section__button[href="/404"])
+  .section__grid > .col-span-4:has(button.section__button) {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+
+  /* Keep button centred and text inside screen */
+  html body section:has(button.section__button[href="/404"])
+  button.section__button[href="/404"] {
+    width: auto !important;
+    max-width: calc(100% - 24px) !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+    justify-content: center !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  html body section:has(button.section__button[href="/404"])
+  button.section__button[href="/404"] > span:first-child {
+    white-space: normal !important;
+    overflow: visible !important;
+    overflow-wrap: anywhere !important;
+  }
+
+}
+
+
+/* ==========================================
+   ATELIER TALYA — ALL MOBILE DIVIDERS
+   30PX HEIGHT / ORIGINAL STRIPE PROPORTIONS
+   DESKTOP UNCHANGED
+   ========================================== */
+
+@media screen and (max-width: 767px) {
+
+  /* 1. COVER DIVIDERS — LIME + LAVENDER/BLUE */
+
+  html body section[id^="tile-cover-"]:not(#tile-cover-bnfAa5) {
+    border-bottom-width: 30px !important;
+
+    background-image:
+      linear-gradient(
+        #CEDB67,
+        #CEDB67
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0px 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    background-size:
+      100% 15px,
+      100% 15px !important;
+
+    background-position:
+      left bottom 15px,
+      left bottom !important;
+
+    background-repeat: no-repeat !important;
+  }
+
+  /* 2. FOOTER DIVIDER */
+
+  html body section[id^="tile-footer-"] {
+    border-top-width: 30px !important;
+
+    background-image:
+      linear-gradient(
+        #CEDB67,
+        #CEDB67
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #EA73D1 0px 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    background-size:
+      100% 15px,
+      100% 15px !important;
+
+    background-position:
+      left top,
+      left top 15px !important;
+
+    background-repeat: no-repeat !important;
+  }
+
+  /* 3. IMAGE GALLERY DIVIDER */
+
+  html body section#tile-image-gallery-jgdXkm {
+    padding-bottom: 30px !important;
+
+    background-image:
+      linear-gradient(
+        #CC1426,
+        #CC1426
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #CBE6E9 0px 16px,
+        #9BA2CF 16px 32px
+      ) !important;
+
+    background-size:
+      100% 15px,
+      100% 15px !important;
+
+    background-position:
+      left bottom,
+      left bottom 15px !important;
+
+    background-repeat: no-repeat !important;
+  }
+
+  /* 4. FEATURED PRODUCTS DIVIDER
+     TWO BANDS ONLY */
+
+  html body section#tile-category-products-q9rKWZ {
+    padding-bottom: 30px !important;
+
+    background-image:
+      linear-gradient(
+        #9BA2CF,
+        #9BA2CF
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #EA73D1 0px 16px,
+        #CC1725 16px 32px
+      ) !important;
+
+    background-size:
+      100% 15px,
+      100% 15px !important;
+
+    background-position:
+      left bottom,
+      left bottom 15px !important;
+
+    background-repeat: no-repeat !important;
+  }
+
+  /* 5. HOMEPAGE + ARCHIVE DIVIDERS */
+
+  html body section#tile-cover-RRKvfU + section,
+  html body section#tile-cover-Grccqb + section {
+    border-top-width: 30px !important;
+  }
+
+  html body section#tile-cover-RRKvfU + section::before,
+  html body section#tile-cover-Grccqb + section::before {
+    height: 30px !important;
+    top: -30px !important;
+
+    background:
+      linear-gradient(
+        #CEDB67,
+        #CEDB67
+      ) top / 100% 15px no-repeat,
+
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0px 16px,
+        #CBE6E9 16px 32px
+      ) bottom / 100% 15px no-repeat !important;
+  }
+
+}
+/* ==========================================
+   ATELIER TALYA — DESKTOP HEADER HEIGHT ONLY
+   ========================================== */
+
+@media screen and (min-width: 1200px) {
+
+  html body .ins-header__inner {
+    min-height: 130px !important;
+  }
+
+}
+
+
+/* JANE AUSTEN — FEATURE LIST HEADINGS */
+
+html body section.ins-tile:has(.ins-accordion)
+h2.ins-tile__title,
+html body section.ins-tile:has(.ins-accordion)
+h2.ins-tile__title span {
+  font-family: 'Jane Austen', cursive !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+/* ==========================================
+   JANE AUSTEN — INFORMATION PAGE HEADINGS
+   ========================================== */
+
+html body section.ins-tile--text h2.ins-tile__title,
+html body section.ins-tile--text h2.ins-tile__title span {
+  font-family: 'Jane Austen', cursive !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+
+/* FORCE JANE AUSTEN ON TEXT PAGE HEADINGS */
+
+html body section.ins-tile--text:has(h2.ins-tile__title span) h2.ins-tile__title,
+html body section.ins-tile--text:has(h2.ins-tile__title span) h2.ins-tile__title span {
+  font-family: 'Jane Austen', cursive !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+
+/* ==========================================
+   FEATURE LIST — BOTTOM DIVIDER
+   ========================================== */
+
+html body section#tile-feature-list-daMhPF {
+  border-bottom: 60px solid transparent !important;
+
+  border-image-source: linear-gradient(
+    to bottom,
+    transparent 0 50%,
+    #EA73D1 50% 100%
+  ) !important;
+}
+
+/* Divider using layered backgrounds */
+html body section#tile-feature-list-daMhPF {
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 50%,
+      #EA73D1 50%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #9BA2CF 0 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size:
+    100% 60px,
+    100% 60px !important;
+
+  background-position:
+    bottom,
+    bottom !important;
+
+  background-repeat: no-repeat !important;
+}
+
+/* MOBILE — half-size divider */
+@media screen and (max-width: 767px) {
+  html body section#tile-feature-list-daMhPF {
+    border-bottom-width: 30px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 50%,
+        #EA73D1 50%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    background-size:
+      100% 30px,
+      100% 30px !important;
+  }
+}
+
+/* FAQ SECTION — SPACE ABOVE DIVIDER */
+
+html body section#tile-feature-list-daMhPF
+.section__container {
+  padding-bottom: 40px !important;
+}
+
+/* MOBILE ONLY */
+@media screen and (max-width: 767px) {
+  html body section#tile-feature-list-daMhPF
+  .section__container {
+    padding-bottom: 24px !important;
+  }
+}
+
+/* JEWELLERY CARE & CLEANING — DIVIDER */
+
+html body section.ins-tile--feature-list:has(
+  #feature-list-GEzyXP-FLT22
+) .section__container {
+  padding-bottom: 40px !important;
+}
+
+/* Striped divider */
+html body section.ins-tile--feature-list:has(
+  #feature-list-GEzyXP-FLT22
+)::after {
+  content: "" !important;
+  display: block !important;
+  width: 100% !important;
+  height: 78px !important;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #9BA2CF 0 32px,
+      #CBE6E9 32px 64px
+    ) top / 100% 50% no-repeat,
+    #EA73D1 !important;
+}
+
+/* MOBILE ONLY */
+@media screen and (max-width: 767px) {
+  html body section.ins-tile--feature-list:has(
+    #feature-list-GEzyXP-FLT22
+  ) .section__container {
+    padding-bottom: 24px !important;
+  }
+
+  html body section.ins-tile--feature-list:has(
+    #feature-list-GEzyXP-FLT22
+  )::after {
+    height: 39px !important;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0 16px,
+        #CBE6E9 16px 32px
+      ) top / 100% 50% no-repeat,
+      #EA73D1 !important;
+  }
+}
+
+/* ==========================================
+   ATELIER TALYA — MATCHING FAQ + JEWELLERY
+   CARE DIVIDERS
+   ========================================== */
+
+/* Jewellery Care — match the working FAQ divider */
+html body section#tile-feature-list-GEzyXP {
+  border-bottom: 60px solid transparent !important;
+  border-image: none !important;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 50%,
+      #EA73D1 50%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #9BA2CF 0 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size:
+    100% 60px,
+    100% 60px !important;
+
+  background-position:
+    bottom,
+    bottom !important;
+
+  background-repeat: no-repeat !important;
+}
+
+/* Match the FAQ spacing above the divider */
+html body section#tile-feature-list-GEzyXP
+.section__container {
+  padding-bottom: 40px !important;
+}
+
+/* Remove any previous extra divider */
+html body section#tile-feature-list-GEzyXP::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* MOBILE — same divider ratio and spacing */
+@media screen and (max-width: 767px) {
+
+  html body section#tile-feature-list-GEzyXP {
+    border-bottom-width: 30px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 50%,
+        #EA73D1 50%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    background-size:
+      100% 30px,
+      100% 30px !important;
+  }
+
+  html body section#tile-feature-list-GEzyXP
+  .section__container {
+    padding-bottom: 24px !important;
+  }
+}
+
+/* JEWELLERY CARE & CLEANING — DIVIDER FIX */
+
+html body section#tile-feature-list-GEzyXP::after {
+  content: "" !important;
+  display: block !important;
+  position: relative !important;
+
+  width: 100% !important;
+  height: 60px !important;
+
+  background:
+    linear-gradient(
+      to bottom,
+      transparent 0 50%,
+      #EA73D1 50% 100%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #9BA2CF 0 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  border: 0 !important;
+  margin: 40px 0 0 !important;
+}
+
+/* MOBILE — HALF HEIGHT, HALF STRIPE WIDTH */
+
+@media screen and (max-width: 767px) {
+  html body section#tile-feature-list-GEzyXP::after {
+    height: 30px !important;
+
+    background:
+      linear-gradient(
+        to bottom,
+        transparent 0 50%,
+        #EA73D1 50% 100%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    margin-top: 24px !important;
+  }
+}
+
+
+/* SHIPPING & RETURNS — MATCH JEWELLERY CARE */
+
+html body section#tile-feature-list-daMhPF
+.section__container {
+  padding-bottom: 40px !important;
+}
+
+html body section#tile-feature-list-daMhPF::after {
+  content: "" !important;
+  display: block !important;
+  width: 100% !important;
+  height: 78px !important;
+  margin-top: 40px !important;
+
+  background:
+    linear-gradient(
+      to bottom,
+      transparent 0 50%,
+      #EA73D1 50% 100%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #9BA2CF 0 40px,
+      #CBE6E9 40px 80px
+    ) !important;
+
+  background-size: 100% 100% !important;
+}
+
+/* MOBILE — SAME PROPORTIONS AT HALF HEIGHT */
+
+@media screen and (max-width: 767px) {
+
+  html body section#tile-feature-list-daMhPF
+  .section__container {
+    padding-bottom: 24px !important;
+  }
+
+  html body section#tile-feature-list-daMhPF::after {
+    height: 39px !important;
+    margin-top: 24px !important;
+
+    background:
+      linear-gradient(
+        to bottom,
+        transparent 0 50%,
+        #EA73D1 50% 100%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 20px,
+        #CBE6E9 20px 40px
+      ) !important;
+  }
+}
+
+/* SIZE GUIDE — PROPORTIONAL STRIPED DIVIDER */
+
+html body section#tile-text-kTMdWE {
+  border-bottom: 0 !important;
+}
+
+html body section#tile-text-kTMdWE::after {
+  content: none !important;
+}
+
+html body section#tile-text-kTMdWE > .section__animation::after {
+  content: "" !important;
+  display: block !important;
+  width: 100% !important;
+  height: 60px !important;
+  margin-top: 40px !important;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 50%,
+      #EA73D1 50%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #9BA2CF 0 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+}
+
+/* MOBILE — HALF-SCALE DIVIDER */
+
+@media screen and (max-width: 767px) {
+  html body section#tile-text-kTMdWE > .section__animation::after {
+    height: 30px !important;
+    margin-top: 24px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 50%,
+        #EA73D1 50%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+  }
+}
+
+/* SIZE GUIDE — INCREASE BOTTOM SPACING */
+
+html body section#tile-text-kTMdWE
+> .section__animation::after {
+  margin-top: 80px !important;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 767px) {
+  html body section#tile-text-kTMdWE
+  > .section__animation::after {
+    margin-top: 48px !important;
+  }
+}
+
+/* =========================================
+   GOLD PURITY & REFINING DISCLAIMER
+   CORRECTED DIVIDER PROPORTIONS
+========================================= */
+
+html body section#tile-text-R5Tmfg {
+  border-bottom: 0 !important;
+}
+
+html body section#tile-text-R5Tmfg::after {
+  content: none !important;
+}
+
+/* DESKTOP */
+
+html body section#tile-text-R5Tmfg
+> .section__animation::after {
+
+  content: "" !important;
+  display: block !important;
+  width: 100% !important;
+  height: 60px !important;
+  margin-top: 40px !important;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 50%,
+      #EA73D1 50%
+    ),
+    repeating-linear-gradient(
+      to right,
+      #9BA2CF 0 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 767px) {
+
+  html body section#tile-text-R5Tmfg
+  > .section__animation::after {
+
+    height: 30px !important;
+    margin-top: 24px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 50%,
+        #EA73D1 50%
+      ),
+      repeating-linear-gradient(
+        to right,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+  }
+}
+
+/* =========================================
+   GOLD PURITY & REFINING DISCLAIMER
+   MATCH SIZE GUIDE PADDING
+========================================= */
+
+/* DESKTOP */
+
+@media screen and (min-width: 768px) {
+
+  html body section#tile-text-R5Tmfg
+  > .section__animation
+  > .section__container {
+
+    padding-top: 100px !important;
+    padding-bottom: 60px !important;
+  }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 767px) {
+
+  html body section#tile-text-R5Tmfg
+  > .section__animation
+  > .section__container {
+
+    padding-top: 80px !important;
+    padding-bottom: 60px !important;
+  }
+
+}
+
+/* =========================================
+   JEWELLERY & STONE DISCLAIMER
+   MATCH FAQ SPACING
+========================================= */
+
+/* DESKTOP */
+
+@media screen and (min-width: 768px) {
+
+  html body section#tile-text-LjPVQQ
+  > .section__animation
+  > .section__container {
+    padding-top: 100px !important;
+    padding-bottom: 60px !important;
+  }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 767px) {
+
+  html body section#tile-text-LjPVQQ
+  > .section__animation
+  > .section__container {
+    padding-top: 80px !important;
+    padding-bottom: 60px !important;
+  }
+
+}
+
+
+/* =========================================
+   FAQs – ALL YOU NEED TO KNOW
+   FIT ILLUSTRATION WITHOUT CROPPING
+   DESKTOP ONLY
+========================================= */
+
+@media screen and (min-width: 900px) {
+
+  html body #tile-cover-VJie3n
+  .ins-tile__background,
+  html body #tile-cover-VJie3n
+  .ins-tile__image {
+
+    height: 440px !important;
+    overflow: hidden !important;
+  }
+
+  html body #tile-cover-VJie3n
+  picture.ins-picture--full {
+
+    height: 440px !important;
+    min-height: 440px !important;
+
+    background-size: auto 60% !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+
+    transform: none !important;
+  }
+
+}
+
+
+/* =========================================
+   FAQs – NAVIGATION BUTTONS DIVIDER
+   MATCH EXISTING SITE DIVIDERS
+   DESKTOP + MOBILE
+========================================= */
+
+/* DESKTOP – 60px total */
+html body section#tile-logo-gallery-bENtRW {
+  border-bottom: 60px solid transparent !important;
+  border-image: none !important;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 0 50%,
+      #EA73D1 50% 100%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #9BA2CF 0 30px,
+      #CBE6E9 30px 60px
+    ) !important;
+
+  background-size:
+    100% 60px,
+    100% 60px !important;
+
+  background-position:
+    left bottom,
+    left bottom !important;
+
+  background-origin: border-box !important;
+  background-clip: border-box !important;
+  background-repeat: no-repeat !important;
+}
+
+/* MOBILE – 30px total */
+@media screen and (max-width: 767px) {
+  html body section#tile-logo-gallery-bENtRW {
+    border-bottom-width: 30px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 0 50%,
+        #EA73D1 50% 100%
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    background-size:
+      100% 30px,
+      100% 30px !important;
+  }
+}
+
+/* =========================================
+   FAQs NAVIGATION – FINAL SIZE OVERRIDE
+   DESKTOP + MOBILE
+========================================= */
+
+/* DESKTOP */
+@media screen and (min-width: 768px) {
+
+  html body section#tile-logo-gallery-bENtRW {
+    border-bottom-width: 60px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 0 30px,
+        #EA73D1 30px 60px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0 30px,
+        #CBE6E9 30px 60px
+      ) !important;
+
+    background-size:
+      100% 60px,
+      100% 60px !important;
+  }
+
+}
+
+/* MOBILE */
+@media screen and (max-width: 767px) {
+
+  html body section#tile-logo-gallery-bENtRW {
+    border-bottom-width: 30px !important;
+
+    background-image:
+      linear-gradient(
+        to bottom,
+        transparent 0 15px,
+        #EA73D1 15px 30px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        #9BA2CF 0 15px,
+        #CBE6E9 15px 30px
+      ) !important;
+
+    background-size:
+      100% 30px,
+      100% 30px !important;
+  }
+
+}
+
+
+/* =========================================
+   ATELIER TALYA – SLIDER SCRIPT FIX
+   DESKTOP + MOBILE
+========================================= */
+
+html body [tile-id="slider-maRQLa"]
+.ins-tile__tagline,
+html body [tile-id="slider-maRQLa"]
+.ins-tile__headline {
+  overflow: visible !important;
+  padding-top: 15px !important;
+  padding-bottom: 20px !important;
+}
+
+/* Allow script lettering to extend naturally */
+
+html body [tile-id="slider-maRQLa"]
+.ins-tile__tagline p,
+html body [tile-id="slider-maRQLa"]
+.ins-tile__headline {
+  line-height: 1.4 !important;
+  overflow: visible !important;
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  html body [tile-id="slider-maRQLa"]
+  .ins-tile__tagline,
+  html body [tile-id="slider-maRQLa"]
+  .ins-tile__headline {
+    padding-top: 10px !important;
+    padding-bottom: 15px !important;
+  }
+}
+
+/* DESKTOP – CONSISTENT NAVIGATION SQUIGGLES */
+
+@media screen and (min-width: 1200px) {
+
+  html body .ins-header__menu-inner
+  > .ins-header__menu-link
+  > a.ins-header__menu-link-title::after {
+
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+
+    height: 10px !important;
+
+    margin: 0 !important;
+    transform: none !important;
+
+    background-size: 100px 8px !important;
+    background-position: center center !important;
+    background-repeat: repeat-x !important;
+
+    clip-path: inset(0) !important;
+
+  }
+
+}
+
+/* DESKTOP – DROPDOWN SQUIGGLE ALIGNMENT */
+
+@media screen and (min-width: 1200px) {
+
+  html body a.ins-header__dropdown-link-title {
+
+    width: fit-content !important;
+    max-width: 100% !important;
+    align-self: flex-start !important;
+
+  }
+
+  html body a.ins-header__dropdown-link-title::after {
+
+    left: 0 !important;
+    right: auto !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 8px !important;
+
+    background-size: 100px 8px !important;
+    background-position: center center !important;
+    background-repeat: repeat-x !important;
+
+  }
+
+}
+/* =========================================
+   MY FAVORITES – CREAM COLOURWAY
+   DESKTOP + MOBILE
+========================================= */
+
+/* Page background */
+
+html body .ins-tile--product-browser:has(.ec-store__favorites-page),
+html body #ecwid-products:has(.ec-store__favorites-page),
+html body .ec-wrapper:has(.ec-store__favorites-page),
+html body .ec-store__favorites-page {
+
+  background-color: #FBF8F2 !important;
+  --bg-color: #FBF8F2 !important;
+  --fg-color: #1C1A49 !important;
+  color: #1C1A49 !important;
+
+}
+
+/* Heading and body text */
+
+html body .ec-store__favorites-page .ec-header-h1,
+html body .ec-store__favorites-page .ec-page-body,
+html body .ec-store__favorites-page .ec-page-body p {
+
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+
+}
+
+/* Bottom navigation labels */
+
+html body .ec-store__favorites-page .ec-footer a,
+html body .ec-store__favorites-page .ec-footer__link {
+
+  color: #CC1725 !important;
+  -webkit-text-fill-color: #CC1725 !important;
+
+}
+
+/* Bottom navigation hover */
+
+html body .ec-store__favorites-page .ec-footer a:hover,
+html body .ec-store__favorites-page .ec-footer a:hover * {
+
+  color: #EA73D1 !important;
+  -webkit-text-fill-color: #EA73D1 !important;
+
+}
+
+/* =========================================
+   SHOPPING CART & CHECKOUT – CREAM COLOURWAY
+   DESKTOP + MOBILE
+========================================= */
+
+/* Page background */
+
+html body .ins-tile--product-browser:has(.ec-store__cart-page),
+html body #ecwid-products:has(.ec-store__cart-page),
+html body .ec-wrapper:has(.ec-store__cart-page),
+html body .ec-store__cart-page {
+
+  background-color: #FBF8F2 !important;
+  --bg-color: #FBF8F2 !important;
+  --fg-color: #1C1A49 !important;
+  color: #1C1A49 !important;
+
+}
+
+/* Headings and body text */
+
+html body .ec-store__cart-page .ec-header-h1,
+html body .ec-store__cart-page .ec-header-h2,
+html body .ec-store__cart-page .ec-header-h3,
+html body .ec-store__cart-page .ec-page-body,
+html body .ec-store__cart-page p {
+
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+
+}
+
+/* Bottom navigation labels */
+
+html body .ec-store__cart-page .ec-footer a,
+html body .ec-store__cart-page .ec-footer__link {
+
+  color: #CC1725 !important;
+  -webkit-text-fill-color: #CC1725 !important;
+
+}
+
+/* Bottom navigation hover */
+
+html body .ec-store__cart-page .ec-footer a:hover,
+html body .ec-store__cart-page .ec-footer a:hover * {
+
+  color: #EA73D1 !important;
+  -webkit-text-fill-color: #EA73D1 !important;
+
+}
+
+/* SHOPPING CART – PINK ACCENTS */
+
+html body .ins-tile--product-browser:has(.ec-store__cart-page),
+html body #ecwid-products:has(.ec-store__cart-page),
+html body .ec-store__cart-page {
+
+  --fg-accented-color: #EA73D1 !important;
+  --bg-accented-color: #EA73D1 !important;
+  --color-link: #EA73D1 !important;
+  --color-link-hover: #EA73D1 !important;
+  accent-color: #EA73D1 !important;
+
+}
+
+/* SHOPPING CART – PINK CHECKOUT BUTTON */
+
+html body .ec-store .ec-cart__button--checkout
+button.form-control__button {
+
+  background-color: #EA73D1 !important;
+  border-color: #EA73D1 !important;
+
+}
+
+/* Checkout button text */
+
+html body .ec-store .ec-cart__button--checkout
+.form-control__button-text {
+
+  color: #FBF8F2 !important;
+  -webkit-text-fill-color: #FBF8F2 !important;
+
+}
+
+/* Checkout button hover */
+
+html body .ec-store .ec-cart__button--checkout
+button.form-control__button:hover {
+
+  background-color: #EA73D1 !important;
+  border-color: #EA73D1 !important;
+
+}
+
+/* HEADER – SHOPPING CART NUMBER */
+
+html body .ins-header__icon--cart[data-count]::after {
+
+  color: #CC1725 !important;
+  -webkit-text-fill-color: #CC1725 !important;
+
+  font-family: 'Archivo Black', sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 10px !important;
+  line-height: 1 !important;
+  letter-spacing: 0 !important;
+
+}
+
+
+.grid-category__shadow {display: none !important;}
+
+/* ATELIER TALYA — EMBEDDED PNG CURSOR */
+html body,
+html body * {
+  cursor: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAGmUlEQVRYhb2XWWxWxxXH/2dm7vJt/mxwsDHG2BAIYMABY8DEGEcRtH2oRCuxSIRUUSOUpzZ9olJUqWkfqqpSF6WialCSNkiBkOShqlqJtgKaytAUA2YxEIgxYOQVjJdvvXNnTh/AbgReU9r/25wz8z+/O6O5OgNMIt5+RE6WfxKiyZI9G1t/y4Q6MN7MuclDVSeqcv83gI6mDj82L9XMcclqi6/NkZRr7pgPOG9+XXZmbeZJAaiJEpFweIvaGhsxfZZksZwjX0susfdsoA+mvtHtnX+v1B04QCeeD/9bADFRgi1vE1WqwtngL9THcncBCDFbbPBeK1jrfSe+uzc6+29dDRdq/2cAolwugaIqSC5HYImZ+x6mlKhQG9RK1xGC/9793LmfXf/ade+JAvQ2XFgoVrg8OlZbIgnTqq88HLI5nmsWtY6hxeqq9/3CTQmTPdrTeL7qiQFYww1qmTM2pgit4svaB5DWp3LNVKUgytUmoYjFbFHn/6BwEVWqQ131rV95IgAgrkERJcEYZINONuiklW4mvz91SxZJLSpVIwBwqcixRQ8kl3uvxlc669w3uuvPvzQTgIluQU2wf6SAqt02csnCJytGrMPDJmmv6SFRpa7Ao2VqvgqR5h4kqAxA1NkZqxWJ7N5uOh+be7LmN18agEpkAWaJ++6WSAkUngYA265PeOvdLkrKCt2c70CXOS3KpEDEpsgVV0172G8vhr5l48Cln/Y81zpQ2vzsB1MBPHYEvP2IlCWS/JdjZfl3Uikw7gGAbgkiVCSrITDP2eQ1ONtjlewT6wOp1fYz3SMqZYGzM1Lj7YqvE4vFDVnrfq+7vnXdjAHu9iycQ8UUMFGJ91LM1x+k28G4ryQYQPQ/K/kpVedudnZHznKBEBQVNQDcBzkyzq7YUlGhftHV1FI8IwCtqRBFSgMAfFqqXoiEwf6RXlrn6XENqt1GcyZwOW8vPgxlRFxoAEnv1fgsyc6vZgQgFbkQY78AUJQitt/MoRJVNIEHud+MPhO8lw7BGAAjhQcAgEdLne3Rsq76c9umDWAYDgSBmbPmU31KNwfD7rcTF7nfDE74GYQid0/cMx9nrsIghQTZsQJrnDoxS77eVt3mTguABDL2clAQvD1yTSyTvrPV2yzmigruCO14BmPrfFqONW4Y/DHdRzHxhbkUc3dE00VJvXN6AEbetVd0tbcn4VGBWA0AULTA3DSRyQAAQC5UjaSIbIf2cd/+Czm+CkafeNpZRT7tmBZAiTswIOap9uBgKov75p+j8+jBrvKj8x+V2uw7iFJoh2wuvBj0hn/Kfh78fGiQAjSNdwyP78CJ50NY7nFfSSwLT2trzgR/BWDFfCcLw51TAUBBigppRKVqVHXeZrnBc5AUw1TnthUn7fwpAQDA9Jo+AFBb/Y1UKLzwSOZTKhXW3ueuKQEkKTxo3PL6H7nm8FKQc19JPOMsdjIQOj4tAA5wyWbsdQAQi1Sj+rofC/6QWWQ7w/xU9UnAsR3ay7+duuIsd6XT5G8C4NshK1jI4WkBEPiovWHujQUiYpW7K3ZTH81WkeZrkxLkMGKagw1OgzeE2WLNaNjc0H5JyWe3pwVQevLZFnMsO9blkOWe8HgQiewrjOTez6Q4j0vjFrfUn/8wI/yfFN6EIpV7K31dn8p/gjS34mp4hz7cYaYFQCC2t00L5/gyABscytzydkcKQPyU963YIn04necMn31kmQ4Op257L8aixMhRlFitUP3mL/nl2TeGqq2x745fawJ1bTy7QNVH3lcrvACuJVHp1iJr2m2nHTIt+bhtCxfTCucSh+ySANlhG8EIR2WF7KWFTkaWS0nFopgkqfQPB+/MPbbqBQI9do0nfZh0NZz/pVC8Vyxx20RCaCxWOblAxhARcf3nzJC7LVoPw7fy72YGxDI1LOdJISrVpi9Y5IJ30q1oy+6Zc6r28/FqTPguAIB0IrovYTLV7ouxKigsGo3by/q40xRJ8BC36I/S0n05Npsk1eiDqTOiMm7x4GjTwUfZc+Hl4MdlExSfcgcAoHf9xRJbZH/nfzdZTElaC4CDt0YuyPVeCt3WyK/6a/GwTzA3wk9kkfARpYLcgfQgboavl56sOTaZ/5QAAMC1LU63r36kat1GtdrVwe9T69y9idOjzelDhTxoz+XfHCrnFI6SoX2lJ2v6JjSdCcCoOuvbZjnQe61Pm1WlU4xihIIE2/6Q7R2TtWl7XEIdLjm5sn0mvl9avP2I7Gtqe+z3OhP9G7AZzw/CU5N3AAAAAElFTkSuQmCC") 8 1, auto !important;
+  cursor: -webkit-image-set(url("data:image/png;base64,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") 2x) 8 1, auto !important;
+}
+html body input,
+html body textarea,
+html body [contenteditable="true"] {
+  cursor: text !important;
+}
+
+/* ATELIER TALYA — PRODUCT FAVOURITE BUTTON */
+
+/* Red border and text */
+html body button.form-control__button[aria-label="Save this product for later"] {
+  border: 1px solid #CC1725 !important;
+  color: #CC1725 !important;
+}
+
+/* Red button text */
+html body button[aria-label="Save this product for later"]
+.form-control__button-text {
+  color: #CC1725 !important;
+  -webkit-text-fill-color: #CC1725 !important;
+}
+
+/* Hide the original Ecwid heart */
+html body button[aria-label="Save this product for later"]
+.form-control__button-svg svg {
+  display: none !important;
+}
+
+/* Custom Talya heart icon */
+html body button[aria-label="Save this product for later"]
+.form-control__button-svg .svg-icon {
+  display: inline-block !important;
+  width: 24px !important;
+  height: 24px !important;
+  background: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/WISHLIST.svg") center center / contain no-repeat !important;
+}
+
+/* Maintain red border and text on hover */
+html body button.form-control__button[aria-label="Save this product for later"]:hover {
+  border-color: #CC1725 !important;
+  color: #CC1725 !important;
+}
+
+/* ATELIER TALYA — SAVED FAVOURITES BUTTONS */
+
+/* Red borders and text */
+html body .favorite-product__button-saved .form-control__button,
+html body .favorite-product__button-view .form-control__button {
+  border: 1px solid #CC1725 !important;
+  color: #CC1725 !important;
+}
+
+/* Red button text */
+html body .favorite-product__button-saved .form-control__button-text,
+html body .favorite-product__button-view .form-control__button-text {
+  color: #CC1725 !important;
+  -webkit-text-fill-color: #CC1725 !important;
+}
+
+/* Hide the default filled heart */
+html body .favorite-product__button-saved .form-control__button-svg svg {
+  display: none !important;
+}
+
+/* Replace with custom Talya heart */
+html body .favorite-product__button-saved .form-control__button-svg .svg-icon {
+  display: inline-block !important;
+  width: 24px !important;
+  height: 24px !important;
+  background: url("https://raw.githubusercontent.com/mixipixio-cpu/website-fonts/refs/heads/main/WISHLIST.svg") center center / contain no-repeat !important;
+}
+
+/* Maintain red borders on hover */
+html body .favorite-product__button-saved .form-control__button:hover,
+html body .favorite-product__button-view .form-control__button:hover {
+  border-color: #CC1725 !important;
+  color: #CC1725 !important;
+}
+
+/* =========================================
+   ATELIER TALYA — MY ACCOUNT PAGE COLOURS
+   ========================================= */
+
+/* Cream page background and colour variables */
+html body .ins-tile--product-browser:has(.ec-store__account-page),
+html body #ecwid-products:has(.ec-store__account-page),
+html body .ec-wrapper:has(.ec-store__account-page),
+html body .ec-store__account-page {
+  background-color: #FBF8F2 !important;
+  color: #1C1A49 !important;
+
+  --bg-color: #FBF8F2 !important;
+  --fg-color: #1C1A49 !important;
+  --fg-accented-color: #EA73D1 !important;
+  --bg-accented-color: #EA73D1 !important;
+  --color-link: #EA73D1 !important;
+  --color-link-hover: #CC1725 !important;
+
+  accent-color: #EA73D1 !important;
+}
+
+/* Navy headings and body text */
+html body .ec-store__account-page h1,
+html body .ec-store__account-page h2,
+html body .ec-store__account-page h3,
+html body .ec-store__account-page h4,
+html body .ec-store__account-page .ec-header-h1,
+html body .ec-store__account-page .ec-header-h2,
+html body .ec-store__account-page .ec-header-h3,
+html body .ec-store__account-page .ec-page-title,
+html body .ec-store__account-page p {
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+}
+
+/* Pink account links */
+html body .ec-store__account-page .ec-cart a {
+  color: #EA73D1 !important;
+  -webkit-text-fill-color: #EA73D1 !important;
+}
+
+/* Account input fields */
+html body .ec-store__account-page input {
+  background-color: #FBF8F2 !important;
+  color: #1C1A49 !important;
+  border-color: #B9B7C5 !important;
+}
+
+/* Lavender placeholder text */
+html body .ec-store__account-page input::placeholder {
+  color: #9BA2CF !important;
+  -webkit-text-fill-color: #9BA2CF !important;
+}
+
+/* Pink Continue button */
+html body .ec-store__account-page
+.form-control--primary .form-control__button {
+  background-color: #EA73D1 !important;
+  border-color: #EA73D1 !important;
+  color: #1C1A49 !important;
+}
+
+/* Continue button text */
+html body .ec-store__account-page
+.form-control--primary .form-control__button-text {
+  color: #1C1A49 !important;
+  -webkit-text-fill-color: #1C1A49 !important;
+}
+
+/* Red footer navigation */
+html body .ec-store__account-page .ec-footer a,
+html body .ec-store__account-page .ec-footer__link {
+  color: #CC1725 !important;
+  -webkit-text-fill-color: #CC1725 !important;
+}
+
+/* Pink footer navigation hover */
+html body .ec-store__account-page .ec-footer a:hover,
+html body .ec-store__account-page .ec-footer a:hover * {
+  color: #EA73D1 !important;
+  -webkit-text-fill-color: #EA73D1 !important;
+}
+
+/* Account sidebar dividing line */
+html body .ec-store__account-page .ec-cart__sidebar,
+html body .ec-store__account-page .ec-cart__sidebar-inner {
+  border-color: #B9B7C5 !important;
+}
+
+/* ATELIER TALYA — Notification positioning */
+
+/* Desktop */
+@media screen and (min-width: 1200px) {
+    html body .ec-notices.ec-notices--fixed.ec-notices--top {
+        top: 140px !important;
+    }
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) and (max-width: 1199px) {
+    html body .ec-notices.ec-notices--fixed.ec-notices--top {
+        top: 120px !important;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+    html body .ec-notices.ec-notices--fixed.ec-notices--top {
+        top: 100px !important;
+    }
+}
+
+/* ATELIER TALYA — Account sign-in link */
+html body .ec-store .ec-cart-step__change.ec-link {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* ATELIER TALYA — Bespoke slider mobile alignment */
+
+@media screen and (max-width: 767px) {
+
+    html body #tile-slider-maRQLa
+    .ins-tile__slide-content-inner {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        width: 100% !important;
+    }
+
+    html body #tile-slider-maRQLa .ins-tile__tagline,
+    html body #tile-slider-maRQLa .ins-tile__title,
+    html body #tile-slider-maRQLa .ins-tile__description,
+    html body #tile-slider-maRQLa .ins-tile__description * {
+        text-align: center !important;
+        align-self: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    html body #tile-slider-maRQLa .ins-button-wrap {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        align-self: center !important;
+        width: 100% !important;
+    }
+
+    html body #tile-slider-maRQLa .ins-button-wrap a {
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+/* ==========================================
+   ATELIER TALYA — OUR STORY
+   MOBILE ONLY — TEXT ALIGNMENT & SPACING
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+    /* CENTRE TEXT CONTAINERS */
+
+    html body section:is(
+        #tile-call-to-action-4tQhkt,
+        #tile-call-to-action-z4KNVr,
+        #tile-call-to-action-oxt6rh
+    ) .ins-tile__body-inner {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    /* CENTRE HEADINGS AND BODY TEXT */
+
+    html body section:is(
+        #tile-call-to-action-4tQhkt,
+        #tile-call-to-action-z4KNVr,
+        #tile-call-to-action-oxt6rh
+    ) .ins-tile__title,
+
+    html body section:is(
+        #tile-call-to-action-4tQhkt,
+        #tile-call-to-action-z4KNVr,
+        #tile-call-to-action-oxt6rh
+    ) .ins-tile__title *,
+
+    html body section:is(
+        #tile-call-to-action-4tQhkt,
+        #tile-call-to-action-z4KNVr,
+        #tile-call-to-action-oxt6rh
+    ) .ins-tile__description.ins-tile__format,
+
+    html body section:is(
+        #tile-call-to-action-4tQhkt,
+        #tile-call-to-action-z4KNVr,
+        #tile-call-to-action-oxt6rh
+    ) .ins-tile__description.ins-tile__format * {
+        text-align: center !important;
+    }
+
+    /* CENTRE DESCRIPTION CONTAINERS */
+
+    html body section:is(
+        #tile-call-to-action-4tQhkt,
+        #tile-call-to-action-z4KNVr,
+        #tile-call-to-action-oxt6rh
+    ) .ins-tile__description.ins-tile__format {
+        width: 100% !important;
+        align-self: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* THANKS FOR BEING HERE — BUTTON SPACING */
+
+    html body section#tile-call-to-action-7WsAz3
+    .ins-tile__body-inner {
+        padding-bottom: 50px !important;
+    }
+
+}
+
+/* ==========================================
+   ATELIER TALYA — MY LOVE FOR CREATING
+   MOBILE ONLY — TEXT ALIGNMENT
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__body-inner {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__title,
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__title *,
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__description.ins-tile__format,
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__description.ins-tile__format p,
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__description.ins-tile__format * {
+        text-align: center !important;
+    }
+
+    html body section#tile-call-to-action-oxt6rh
+    .ins-tile__description.ins-tile__format {
+        width: 100% !important;
+        align-self: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+}
