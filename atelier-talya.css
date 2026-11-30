@@ -4514,3 +4514,39 @@ html body .ec-store,
 html body .ins-tile--product-browser {
     background-color: #FBF8F2 !important;
 }
+/* ==========================================
+   ATELIER TALYA — HELLO LOVES, I'M TALYA
+   MOBILE ONLY — CENTRE ALL TEXT
+   ========================================== */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-call-to-action-fk4a3M
+    .ins-tile__body-inner {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    html body section#tile-call-to-action-fk4a3M
+    .ins-tile__title,
+
+    html body section#tile-call-to-action-fk4a3M
+    .ins-tile__title *,
+
+    html body section#tile-call-to-action-fk4a3M
+    .ins-tile__description,
+
+    html body section#tile-call-to-action-fk4a3M
+    .ins-tile__description * {
+        text-align: center !important;
+    }
+
+    html body section#tile-call-to-action-fk4a3M
+    .ins-tile__description {
+        width: 100% !important;
+        align-self: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+}
