@@ -4613,3 +4613,10 @@ html body .ins-tile--product-browser {
 [tile-type="IMAGE_GALLERY"] .section__grid::-webkit-scrollbar {
     display: none !important;
 }
+/* Remove duplicate arrows from outer gallery grids */
+
+[tile-type="IMAGE_GALLERY"] .section__grid:not(:has(> .section__grid-item))::scroll-button(left),
+[tile-type="IMAGE_GALLERY"] .section__grid:not(:has(> .section__grid-item))::scroll-button(right) {
+    content: none !important;
+    display: none !important;
+}
