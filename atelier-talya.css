@@ -4551,48 +4551,60 @@ html body .ins-tile--product-browser {
     }
 
 }
+/* IMAGE GALLERY - HORIZONTAL CAROUSEL */
+
 :has(#tile-image-gallery-hKmU8X) [tile-type="IMAGE_GALLERY"] .section__grid:has(.section__grid-item) {
-display: flex;
-flex-direction: row;
-flex-wrap: nowrap;
-overflow-x: scroll;
-scroll-behavior: smooth;
-scroll-snap-type: x mandatory;
-justify-content: flex-start;
-max-width: 95vw !important
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    justify-content: flex-start;
+    max-width: 95vw !important;
 }
+
+/* LEFT CHEVRON */
 
 :has(#tile-image-gallery-hKmU8X) [tile-type="IMAGE_GALLERY"] .section__grid:has(.section__grid-item)::scroll-button(left) {
-content: "<" / "Scroll Left";
-position: relative;
-left: 10px;
-bottom: 170px;
-background-color: transparent;
-border: none;
-font-size: 30px;
-font-weight: 900;
-color: white;
+    content: "❮" / "Scroll Left";
+    position: relative;
+    left: 10px;
+    bottom: 170px;
+    background-color: transparent;
+    border: none;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #FFFFFF;
 }
+
+/* RIGHT CHEVRON */
 
 :has(#tile-image-gallery-hKmU8X) [tile-type="IMAGE_GALLERY"] .section__grid:has(.section__grid-item)::scroll-button(right) {
-content: ">" / "Scroll Right";
-position: absolute;
-right: 30px;
-bottom: 170px;
-background-color: transparent;
-border: none;
-font-size: 30px;
-font-weight: 900;
-color:white;
+    content: "❯" / "Scroll Right";
+    position: absolute;
+    right: 30px;
+    bottom: 170px;
+    background-color: transparent;
+    border: none;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #FFFFFF;
 }
 
+/* GALLERY IMAGE SIZING */
+
 :has(#tile-image-gallery-hKmU8X) [tile-type="IMAGE_GALLERY"] .section__grid .section__grid-item {
-flex-shrink: 0;
-scroll-snap-align: start;
-height: 300px;
-width: 300px
+    flex-shrink: 0;
+    scroll-snap-align: start;
+    height: 300px;
+    width: 300px;
 }
-/* Hide scrollbars on all image galleries */
+
+/* HIDE SCROLLBARS ON ALL IMAGE GALLERIES */
+
 [tile-type="IMAGE_GALLERY"] .section__grid {
     scrollbar-width: none !important;
     -ms-overflow-style: none !important;
@@ -4600,21 +4612,4 @@ width: 300px
 
 [tile-type="IMAGE_GALLERY"] .section__grid::-webkit-scrollbar {
     display: none !important;
-}
-/* White chevrons - existing carousel arrows only */
-
-[tile-type="IMAGE_GALLERY"] .section__grid:has(.section__grid-item)::scroll-button(left) {
-    content: "❮" / "Scroll Left" !important;
-    font-family: Arial, sans-serif !important;
-    font-size: 30px !important;
-    font-weight: 400 !important;
-    color: #FFFFFF !important;
-}
-
-[tile-type="IMAGE_GALLERY"] .section__grid:has(.section__grid-item)::scroll-button(right) {
-    content: "❯" / "Scroll Right" !important;
-    font-family: Arial, sans-serif !important;
-    font-size: 30px !important;
-    font-weight: 400 !important;
-    color: #FFFFFF !important;
 }
