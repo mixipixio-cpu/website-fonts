@@ -4601,3 +4601,24 @@ width: 300px
 [tile-type="IMAGE_GALLERY"] .section__grid::-webkit-scrollbar {
     display: none !important;
 }
+/* White chevron arrows for all image galleries */
+
+[tile-type="IMAGE_GALLERY"] .section__grid::scroll-button(left) {
+    content: "❮" / "Scroll Left";
+    font-family: Arial, sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 400 !important;
+    color: #FFFFFF !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+[tile-type="IMAGE_GALLERY"] .section__grid::scroll-button(right) {
+    content: "❯" / "Scroll Right";
+    font-family: Arial, sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 400 !important;
+    color: #FFFFFF !important;
+    background: transparent !important;
+    border: none !important;
+}
