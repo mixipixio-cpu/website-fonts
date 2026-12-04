@@ -4592,3 +4592,12 @@ scroll-snap-align: start;
 height: 300px;
 width: 300px
 }
+/* Hide scrollbars on all image galleries */
+[tile-type="IMAGE_GALLERY"] .section__grid {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+}
+
+[tile-type="IMAGE_GALLERY"] .section__grid::-webkit-scrollbar {
+    display: none !important;
+}
