@@ -4732,37 +4732,122 @@ html body #tile-cover-aUaiFt
     z-index: 10 !important;
     pointer-events: none !important;
 }
-/* ATELIER TALYA — BESPOKE SECTION
-   REDUCED SPACING + RESPONSIVE ILLUSTRATION */
+/* ATELIER TALYA — NEW GOLD, NEW STORIES
+   RESPONSIVE SPACING AND ILLUSTRATION */
+
+/* DESKTOP */
 
 @media screen and (min-width: 900px) {
 
-    /* REDUCE SECTION HEIGHT */
-
-    html body section#tile-cover-BkngpZ,
-    html body section#tile-cover-BkngpZ > .section__animation,
-    html body section#tile-cover-BkngpZ > .section__animation > .size-full,
-    html body section#tile-cover-BkngpZ .grid-layout-with-bleed,
-    html body section#tile-cover-BkngpZ .grid-container-item {
+    html body #tile-cover-BkngpZ .grid-layout-with-bleed,
+    html body #tile-cover-BkngpZ .grid-container-item {
         height: auto !important;
         min-height: 0 !important;
     }
 
-    /* KEEP ILLUSTRATION WITHIN SECTION */
-
-    html body section#tile-cover-BkngpZ
-    .grid-container-item > .flex {
+    html body #tile-cover-BkngpZ .grid-container-item > .flex {
         position: relative !important;
-    }
-
-    html body section#tile-cover-BkngpZ
-    .ins-tile__background {
-        position: absolute !important;
-        top: 20px !important;
-        bottom: 20px !important;
         height: auto !important;
         min-height: 0 !important;
-        max-height: calc(100% - 40px) !important;
+        padding-top: 50px !important;
+        padding-bottom: 50px !important;
     }
 
+    html body #tile-cover-BkngpZ .ins-tile__background {
+        position: absolute !important;
+        inset: 20px 0 20px auto !important;
+        width: 28% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+    }
+}
+
+/* ILLUSTRATION — ALL SCREEN SIZES */
+
+html body #tile-cover-BkngpZ .ins-tile__image,
+html body #tile-cover-BkngpZ .ins-tile__image picture {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: 100% !important;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+html body #tile-cover-BkngpZ .ins-tile__image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 899px) {
+
+    html body #tile-cover-BkngpZ .grid-layout-with-bleed,
+    html body #tile-cover-BkngpZ .grid-container-item {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    html body #tile-cover-BkngpZ .grid-container-item > .flex {
+        display: flex !important;
+        flex-direction: column !important;
+        height: auto !important;
+        min-height: 0 !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        padding-top: 30px !important;
+        padding-bottom: 30px !important;
+    }
+
+    /* Illustration first */
+
+    html body #tile-cover-BkngpZ .ins-tile__background {
+        order: -1 !important;
+        position: relative !important;
+        inset: auto !important;
+        width: 100% !important;
+        max-width: 320px !important;
+        height: 260px !important;
+        min-height: 0 !important;
+        margin: 0 auto 20px !important;
+        flex-shrink: 0 !important;
+        overflow: hidden !important;
+    }
+
+    /* Bespoke tagline */
+
+    html body #tile-cover-BkngpZ .ins-tile__tagline {
+        order: 1 !important;
+        position: relative !important;
+        top: auto !important;
+        text-align: center !important;
+    }
+
+    /* Main heading */
+
+    html body #tile-cover-BkngpZ .ins-tile__headline {
+        order: 2 !important;
+        position: relative !important;
+        top: auto !important;
+        text-align: center !important;
+    }
+
+    /* Description */
+
+    html body #tile-cover-BkngpZ .ins-tile__footer {
+        order: 3 !important;
+        position: relative !important;
+        top: auto !important;
+        text-align: center !important;
+    }
+
+    html body #tile-cover-BkngpZ .ins-tile__spacer {
+        display: none !important;
+    }
 }
