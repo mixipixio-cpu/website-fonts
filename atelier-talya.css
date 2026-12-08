@@ -4780,23 +4780,59 @@ html body #tile-cover-aUaiFt
     }
 
 }
-/* ATELIER TALYA — NEW GOLD NEW STORIES
-   MOBILE ILLUSTRATION FIX */
+/* ATELIER TALYA — NEW GOLD COVER
+   MOBILE ONLY */
 
 @media screen and (max-width: 899px) {
 
-    html body #tile-cover-BkngpZ .ins-tile__image {
+    html body #tile-cover-aUaiFt {
+        --cover-height: 350px !important;
+    }
+
+    html body #tile-cover-aUaiFt .grid-layout-with-bleed {
+        height: 350px !important;
+        min-height: 350px !important;
+        max-height: 350px !important;
+    }
+
+    html body #tile-cover-aUaiFt .ins-tile__image {
+        height: 150% !important;
+        min-height: 150% !important;
+        top: -25% !important;
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+}
+/* ATELIER TALYA — NEW GOLD ILLUSTRATION
+   MOBILE ONLY */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-cover-BkngpZ
+    .ins-tile__background {
+        position: relative !important;
+        order: -10 !important;
+        width: 100% !important;
+        height: 340px !important;
+        min-height: 340px !important;
+        max-height: 340px !important;
+        flex-shrink: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    html body section#tile-cover-BkngpZ
+    .ins-tile__background .ins-tile__image {
+        width: 100% !important;
+        height: 100% !important;
         background-size: contain !important;
         background-position: center !important;
         background-repeat: no-repeat !important;
     }
 
-    html body #tile-cover-BkngpZ .ins-tile__background {
-        order: -1 !important;
-    }
-
-    html body #tile-cover-BkngpZ .ins-tile__tagline {
-        order: 0 !important;
+    html body section#tile-cover-BkngpZ
+    .ins-tile__tagline {
+        order: -9 !important;
     }
 
 }
