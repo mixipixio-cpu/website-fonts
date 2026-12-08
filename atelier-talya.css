@@ -4780,3 +4780,23 @@ html body #tile-cover-aUaiFt
     }
 
 }
+/* ATELIER TALYA — NEW GOLD NEW STORIES
+   MOBILE ILLUSTRATION FIX */
+
+@media screen and (max-width: 899px) {
+
+    html body #tile-cover-BkngpZ .ins-tile__image {
+        background-size: contain !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    html body #tile-cover-BkngpZ .ins-tile__background {
+        order: -1 !important;
+    }
+
+    html body #tile-cover-BkngpZ .ins-tile__tagline {
+        order: 0 !important;
+    }
+
+}
