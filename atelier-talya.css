@@ -4732,9 +4732,12 @@ html body #tile-cover-aUaiFt
     z-index: 10 !important;
     pointer-events: none !important;
 }
-/* ATELIER TALYA — BESPOKE SECTION SPACING */
+/* ATELIER TALYA — BESPOKE SECTION
+   REDUCED SPACING + RESPONSIVE ILLUSTRATION */
 
 @media screen and (min-width: 900px) {
+
+    /* REDUCE SECTION HEIGHT */
 
     html body section#tile-cover-BkngpZ,
     html body section#tile-cover-BkngpZ > .section__animation,
@@ -4745,21 +4748,21 @@ html body #tile-cover-aUaiFt
         min-height: 0 !important;
     }
 
-}
-/* ATELIER TALYA — BESPOKE ILLUSTRATION SPACING */
-
-@media screen and (min-width: 900px) {
+    /* KEEP ILLUSTRATION WITHIN SECTION */
 
     html body section#tile-cover-BkngpZ
     .grid-container-item > .flex {
-        min-height: 0 !important;
-        height: auto !important;
-        padding-bottom: 50px !important;
+        position: relative !important;
     }
 
     html body section#tile-cover-BkngpZ
-    .grid-layout-with-bleed {
-        min-height: clamp(420px, 25vw, 600px) !important;
+    .ins-tile__background {
+        position: absolute !important;
+        top: 20px !important;
+        bottom: 20px !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: calc(100% - 40px) !important;
     }
 
 }
