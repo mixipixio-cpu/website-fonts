@@ -4732,3 +4732,17 @@ html body #tile-cover-aUaiFt
     z-index: 10 !important;
     pointer-events: none !important;
 }
+/* ATELIER TALYA — BESPOKE SECTION SPACING */
+
+@media screen and (min-width: 900px) {
+
+    html body section#tile-cover-BkngpZ,
+    html body section#tile-cover-BkngpZ > .section__animation,
+    html body section#tile-cover-BkngpZ > .section__animation > .size-full,
+    html body section#tile-cover-BkngpZ .grid-layout-with-bleed,
+    html body section#tile-cover-BkngpZ .grid-container-item {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+}
