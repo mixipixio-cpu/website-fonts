@@ -4746,3 +4746,20 @@ html body #tile-cover-aUaiFt
     }
 
 }
+/* ATELIER TALYA — BESPOKE ILLUSTRATION SPACING */
+
+@media screen and (min-width: 900px) {
+
+    html body section#tile-cover-BkngpZ
+    .grid-container-item > .flex {
+        min-height: 0 !important;
+        height: auto !important;
+        padding-bottom: 50px !important;
+    }
+
+    html body section#tile-cover-BkngpZ
+    .grid-layout-with-bleed {
+        min-height: clamp(420px, 25vw, 600px) !important;
+    }
+
+}
