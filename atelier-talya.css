@@ -4686,31 +4686,29 @@ html body section#tile-cover-aUaiFt
         max-height: 350px !important;
     }
 }
-/* ATELIER TALYA — CLOSE COVER DIVIDER GAP */
+/* ATELIER TALYA — OLD GOLD COVER DIVIDER GAP FIX */
 
 html body section#tile-cover-aUaiFt {
-    background-color: #CEDB67 !important;
+    background-size:
+        100% 36px,
+        100% 30px !important;
+
+    background-position:
+        left bottom 30px,
+        left bottom !important;
 }
 
-html body section#tile-cover-aUaiFt
-.section__animation {
-    box-shadow: 0 6px 0 0 #CEDB67 !important;
-}
-/* ATELIER TALYA — FIX COVER IMAGE GAP
-   OLD GOLD NEW STORIES ONLY */
+/* MOBILE */
 
-html body #tile-cover-aUaiFt .ins-tile__image {
-    transform: none !important;
-    top: 0 !important;
-    bottom: 0 !important;
-    height: 100% !important;
-    min-height: 100% !important;
-    background-size: cover !important;
-    background-position: center center !important;
-}
+@media screen and (max-width: 767px) {
 
-html body #tile-cover-aUaiFt .ins-tile__background {
-    inset: 0 !important;
-    height: 100% !important;
-    overflow: hidden !important;
+    html body section#tile-cover-aUaiFt {
+        background-size:
+            100% 21px,
+            100% 15px !important;
+
+        background-position:
+            left bottom 15px,
+            left bottom !important;
+    }
 }
