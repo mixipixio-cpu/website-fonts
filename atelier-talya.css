@@ -4686,19 +4686,13 @@ html body section#tile-cover-aUaiFt
         max-height: 350px !important;
     }
 }
-/* ATELIER TALYA — REMOVE GAP ABOVE COVER DIVIDER */
+/* ATELIER TALYA — CLOSE COVER DIVIDER GAP */
 
-html body #tile-cover-aUaiFt {
-    padding-bottom: 0 !important;
+html body section#tile-cover-aUaiFt {
+    background-color: #CEDB67 !important;
 }
 
-html body #tile-cover-aUaiFt .section__animation,
-html body #tile-cover-aUaiFt .grid-layout-with-bleed {
-    margin-bottom: 0 !important;
-    padding-bottom: 0 !important;
-}
-
-html body #tile-cover-aUaiFt .section__animation {
-    display: block !important;
-    line-height: 0 !important;
+html body section#tile-cover-aUaiFt
+.section__animation {
+    box-shadow: 0 6px 0 0 #CEDB67 !important;
 }
