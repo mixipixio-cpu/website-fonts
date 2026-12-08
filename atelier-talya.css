@@ -4732,34 +4732,3 @@ html body #tile-cover-aUaiFt
     z-index: 10 !important;
     pointer-events: none !important;
 }
-/* ==========================================
-   ATELIER TALYA — NEW GOLD, NEW STORIES
-   MATCH TREASURE TROVE SPACING
-   PRESERVE EXISTING ILLUSTRATION
-   ========================================== */
-
-/* DESKTOP ONLY */
-
-@media screen and (min-width: 900px) {
-
-    html body section#tile-cover-BkngpZ {
-        height: auto !important;
-        min-height: 0 !important;
-    }
-
-    html body section#tile-cover-BkngpZ
-    .grid-layout-with-bleed {
-        height: auto !important;
-        min-height: 0 !important;
-    }
-
-    html body section#tile-cover-BkngpZ
-    .grid-container-item > .flex {
-        height: auto !important;
-        min-height: 0 !important;
-        padding-top: 50px !important;
-        padding-bottom: 50px !important;
-        justify-content: center !important;
-    }
-
-}
