@@ -4904,7 +4904,7 @@ html body #tile-cover-aUaiFt
     }
 
 }
-/* ATELIER TALYA — BESPOKE DROPDOWN TEXT ONLY */
+/* ATELIER TALYA — BESPOKE DROPDOWN TEXT & PADDING ONLY */
 
 @media screen and (min-width: 1200px) {
 
@@ -4915,11 +4915,25 @@ html body #tile-cover-aUaiFt
         a[title*="NEW GOLD"],
         a[aria-label*="OLD GOLD"],
         a[aria-label*="NEW GOLD"]
-    ) a.ins-header__dropdown-link-title {
-        align-self: center !important;
+    ) {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+        box-sizing: border-box !important;
+    }
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="old-gold"],
+        a[href*="new-gold"],
+        a[title*="OLD GOLD"],
+        a[title*="NEW GOLD"],
+        a[aria-label*="OLD GOLD"],
+        a[aria-label*="NEW GOLD"]
+    ) a {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
         margin-inline: auto !important;
         text-align: center !important;
-        padding-inline: 0 !important;
+        justify-content: center !important;
     }
 
     html body .ins-header__dropdown--1-col:has(
@@ -4933,19 +4947,8 @@ html body #tile-cover-aUaiFt
         justify-content: center !important;
         text-align: center !important;
         width: 100% !important;
-    }
-
-}
-/* BESPOKE — TEXT ALIGNMENT ADJUSTMENT ONLY */
-
-@media screen and (min-width: 1200px) {
-
-    html body .ins-header__dropdown--1-col:has(
-        a[href*="new-gold"],
-        a[href*="old-gold"]
-    ) span[data-part="content"] {
-        position: relative !important;
-        left: -15px !important;
+        left: auto !important;
+        right: auto !important;
     }
 
 }
