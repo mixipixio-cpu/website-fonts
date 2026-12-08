@@ -4904,25 +4904,22 @@ html body #tile-cover-aUaiFt
     }
 
 }
-/* ATELIER TALYA — NEW GOLD COVER
-   MATCH OLD GOLD — MOBILE ONLY */
+/* ATELIER TALYA — BESPOKE DROPDOWN TEXT ALIGNMENT ONLY */
 
-@media screen and (max-width: 899px) {
+@media screen and (min-width: 1200px) {
 
-    html body section#tile-cover-S7pPJC
-    .grid-layout-with-bleed {
-        height: 100vw !important;
-        min-height: 100vw !important;
-        max-height: 100vw !important;
-    }
-
-    html body section#tile-cover-S7pPJC
-    .ins-tile__image {
-        height: 150% !important;
-        min-height: 150% !important;
-        top: -25% !important;
-        background-size: cover !important;
-        background-position: center !important;
+    html body .ins-header__dropdown--1-col
+    a:is(
+        [aria-label*="NEW GOLD"],
+        [aria-label*="OLD GOLD"],
+        [title*="NEW GOLD"],
+        [title*="OLD GOLD"],
+        [href*="new-gold-new-stories"],
+        [href*="old-gold-new-stories"]
+    ) span[data-part="content"] {
+        justify-content: center !important;
+        text-align: center !important;
+        width: 100% !important;
     }
 
 }
