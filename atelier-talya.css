@@ -4932,13 +4932,24 @@ html body #tile-cover-aUaiFt
 @media screen and (min-width: 1200px) {
 
     html body .ins-header__dropdown--1-col:has(
-        a[aria-label*="OLD GOLD"],
-        a[aria-label*="NEW GOLD"],
-        a[title*="OLD GOLD"],
-        a[title*="NEW GOLD"]
+        a[href*="old-gold-new-stories"],
+        a[href*="new-gold-new-stories"]
     ) a {
+        width: 100% !important;
+        box-sizing: border-box !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
         text-align: center !important;
         justify-content: center !important;
+    }
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="old-gold-new-stories"],
+        a[href*="new-gold-new-stories"]
+    ) a span {
+        text-align: center !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
     }
 
 }
