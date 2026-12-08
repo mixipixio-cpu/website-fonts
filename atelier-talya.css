@@ -4904,3 +4904,25 @@ html body #tile-cover-aUaiFt
     }
 
 }
+/* ATELIER TALYA — NEW GOLD COVER
+   MATCH OLD GOLD — MOBILE ONLY */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-cover-S7pPJC
+    .grid-layout-with-bleed {
+        height: 100vw !important;
+        min-height: 100vw !important;
+        max-height: 100vw !important;
+    }
+
+    html body section#tile-cover-S7pPJC
+    .ins-tile__image {
+        height: 150% !important;
+        min-height: 150% !important;
+        top: -25% !important;
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+}
