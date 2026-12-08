@@ -4952,3 +4952,41 @@ html body #tile-cover-aUaiFt
     }
 
 }
+/* ATELIER TALYA — HOMEPAGE COVER MOBILE TEXT CENTRING */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-cover-RRKvfU
+    .ins-tile__headline,
+
+    html body section#tile-cover-RRKvfU
+    .ins-tile__description,
+
+    html body section#tile-cover-RRKvfU
+    .ins-tile__description p {
+        width: 100% !important;
+        text-align: center !important;
+        margin-inline: auto !important;
+    }
+
+}
+/* ATELIER TALYA — MOBILE TALYAVERSE TEXT CENTRING */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-cover-RRKvfU
+    .flex.flex-col.text-left:has(.ins-tile__description) {
+        width: 100% !important;
+        align-self: center !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    html body section#tile-cover-RRKvfU
+    .ins-tile__description p {
+        width: 100% !important;
+        text-align: center !important;
+        margin-inline: auto !important;
+    }
+
+}
