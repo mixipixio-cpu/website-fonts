@@ -4936,3 +4936,16 @@ html body #tile-cover-aUaiFt
     }
 
 }
+/* BESPOKE — TEXT ALIGNMENT ADJUSTMENT ONLY */
+
+@media screen and (min-width: 1200px) {
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="new-gold"],
+        a[href*="old-gold"]
+    ) span[data-part="content"] {
+        position: relative !important;
+        left: -15px !important;
+    }
+
+}
