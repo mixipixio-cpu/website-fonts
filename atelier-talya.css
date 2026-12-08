@@ -4658,26 +4658,47 @@ html body section[tile-type="IMAGE_GALLERY"] *::scroll-button(*) {
     display: none !important;
     visibility: hidden !important;
 }
-/* ATELIER TALYA — MATCH COVER IMAGE HEIGHTS
-   THE ARCHIVE + OLD GOLD NEW STORIES */
+/* ATELIER TALYA — OLD GOLD NEW STORIES COVER HEIGHT */
 
-html body :is(
-    #tile-cover-Grccqb,
-    #tile-cover-aUaiFt
-) .grid-layout-with-bleed {
-    min-height: 600px !important;
-    height: 600px !important;
+html body section#tile-cover-aUaiFt {
+    --cover-height: 600px !important;
 }
 
-/* MOBILE COVER HEIGHT */
+html body section#tile-cover-aUaiFt
+.grid-layout-with-bleed {
+    height: 600px !important;
+    min-height: 600px !important;
+    max-height: 600px !important;
+}
+
+/* MOBILE */
 
 @media screen and (max-width: 767px) {
 
-    html body :is(
-        #tile-cover-Grccqb,
-        #tile-cover-aUaiFt
-    ) .grid-layout-with-bleed {
-        min-height: 350px !important;
-        height: 350px !important;
+    html body section#tile-cover-aUaiFt {
+        --cover-height: 350px !important;
     }
+
+    html body section#tile-cover-aUaiFt
+    .grid-layout-with-bleed {
+        height: 350px !important;
+        min-height: 350px !important;
+        max-height: 350px !important;
+    }
+}
+/* ATELIER TALYA — REMOVE GAP ABOVE COVER DIVIDER */
+
+html body #tile-cover-aUaiFt {
+    padding-bottom: 0 !important;
+}
+
+html body #tile-cover-aUaiFt .section__animation,
+html body #tile-cover-aUaiFt .grid-layout-with-bleed {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+html body #tile-cover-aUaiFt .section__animation {
+    display: block !important;
+    line-height: 0 !important;
 }
