@@ -4992,3 +4992,11 @@ html body #tile-cover-aUaiFt
     }
 
 }
+/* ATELIER TALYA — HOMEPAGE ARCHIVE GALLERY
+   REMOVE BOTTOM SCROLL ARROWS ONLY */
+
+html body #tile-image-gallery-jgdXkm .section__grid::scroll-button(*) {
+    content: none !important;
+    display: none !important;
+    visibility: hidden !important;
+}
