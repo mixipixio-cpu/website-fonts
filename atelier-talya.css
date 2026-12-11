@@ -4629,19 +4629,6 @@ html body .ins-tile--product-browser {
 [tile-type="IMAGE_GALLERY"] .section__grid:has(> .section__grid-item)::scroll-button(right) {
     content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='28' viewBox='0 0 24 40'%3E%3Cpath d='M3 3 L20 20 L3 37' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='butt' stroke-linejoin='miter'/%3E%3C/svg%3E") / "Scroll Right" !important;
 }
-/* ATELIER TALYA — REMOVE ARCHIVE GALLERY ARROWS ONLY */
-
-html body #tile-image-gallery-jgdXkm
-.section__grid::scroll-button(left) {
-    content: none !important;
-    display: none !important;
-}
-
-html body #tile-image-gallery-jgdXkm
-.section__grid::scroll-button(right) {
-    content: none !important;
-    display: none !important;
-}
 /* ATELIER TALYA — NEW GOLD NEW STORIES
    REMOVE GALLERY SCROLL ARROWS */
 
@@ -4650,14 +4637,7 @@ html body #tile-image-gallery-G2Fa9L *::scroll-button(*) {
     display: none !important;
     visibility: hidden !important;
 }
-/* ATELIER TALYA — REMOVE IMAGE GALLERY SCROLL ARROWS */
 
-html body section[tile-type="IMAGE_GALLERY"]::scroll-button(*),
-html body section[tile-type="IMAGE_GALLERY"] *::scroll-button(*) {
-    content: none !important;
-    display: none !important;
-    visibility: hidden !important;
-}
 /* ATELIER TALYA — OLD GOLD NEW STORIES COVER HEIGHT */
 
 html body section#tile-cover-aUaiFt {
@@ -4901,6 +4881,28 @@ html body #tile-cover-aUaiFt
     .ins-tile__headline {
         margin-top: 0 !important;
         text-align: center !important;
+    }
+
+}
+/* ATELIER TALYA — NEW GOLD COVER
+   MATCH OLD GOLD — MOBILE ONLY */
+
+@media screen and (max-width: 899px) {
+
+    html body section#tile-cover-S7pPJC
+    .grid-layout-with-bleed {
+        height: 100vw !important;
+        min-height: 100vw !important;
+        max-height: 100vw !important;
+    }
+
+    html body section#tile-cover-S7pPJC
+    .ins-tile__image {
+        height: 150% !important;
+        min-height: 150% !important;
+        top: -25% !important;
+        background-size: cover !important;
+        background-position: center !important;
     }
 
 }
