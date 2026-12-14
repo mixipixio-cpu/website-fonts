@@ -3010,42 +3010,108 @@ html body section#tile-category-products-q9rKWZ {
     background-repeat: no-repeat !important;
   }
 }
+/* ==========================================
+   ATELIER TALYA — ARCHIVE GALLERY LINKS
+   ALL THREE GALLERIES — MOBILE ONLY
+   ========================================== */
 
-/* ARCHIVE GALLERY — MOBILE ONLY */
 @media screen and (max-width: 899px) {
 
-  /* Centre the button's grid column */
-  html body section:has(button.section__button[href="/404"])
-  .section__grid > .col-span-4:has(button.section__button) {
-    grid-column: 1 / -1 !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-  }
+    /* Remove the empty heading column */
 
-  /* Keep button centred and text inside screen */
-  html body section:has(button.section__button[href="/404"])
-  button.section__button[href="/404"] {
-    width: auto !important;
-    max-width: calc(100% - 24px) !important;
-    min-width: 0 !important;
-    margin: 0 auto !important;
-    justify-content: center !important;
-    white-space: normal !important;
-    text-align: center !important;
-  }
+    html body :is(
+        #tile-image-gallery-jgdXkm,
+        #tile-image-gallery-G2Fa9L,
+        #tile-image-gallery-aZ7YyY
+    ) .section__grid > .col-span-8 {
+        display: none !important;
+    }
 
-  html body section:has(button.section__button[href="/404"])
-  button.section__button[href="/404"] > span:first-child {
-    white-space: normal !important;
-    overflow: visible !important;
-    overflow-wrap: anywhere !important;
-  }
+    /* Give the link the full available width */
+
+    html body :is(
+        #tile-image-gallery-jgdXkm,
+        #tile-image-gallery-G2Fa9L,
+        #tile-image-gallery-aZ7YyY
+    ) .section__grid > .col-span-4 {
+        grid-column: 1 / -1 !important;
+
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+
+        margin-inline: auto !important;
+        padding-inline: 0 !important;
+
+        display: flex !important;
+        justify-content: center !important;
+        justify-items: center !important;
+        align-items: center !important;
+
+        text-align: center !important;
+    }
+
+    /* Centre the link and arrow */
+
+    html body :is(
+        #tile-image-gallery-jgdXkm,
+        #tile-image-gallery-G2Fa9L,
+        #tile-image-gallery-aZ7YyY
+    ) .section__grid > .col-span-4 .section__button {
+        display: inline-flex !important;
+
+        width: fit-content !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        margin: 0 auto !important;
+
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 10px !important;
+
+        text-align: center !important;
+        white-space: normal !important;
+        overflow: visible !important;
+
+        -webkit-text-size-adjust: 100% !important;
+        text-size-adjust: 100% !important;
+    }
+
+    /* Prevent text truncation on actual devices */
+
+    html body :is(
+        #tile-image-gallery-jgdXkm,
+        #tile-image-gallery-G2Fa9L,
+        #tile-image-gallery-aZ7YyY
+    ) .section__button span {
+        display: inline !important;
+
+        width: auto !important;
+        max-width: none !important;
+        min-width: 0 !important;
+
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+
+        -webkit-line-clamp: unset !important;
+        line-clamp: unset !important;
+
+        text-align: center !important;
+    }
+
+    /* Prevent the arrow from shrinking */
+
+    html body :is(
+        #tile-image-gallery-jgdXkm,
+        #tile-image-gallery-G2Fa9L,
+        #tile-image-gallery-aZ7YyY
+    ) .section__button svg {
+        flex-shrink: 0 !important;
+    }
 
 }
-
 
 /* ==========================================
    ATELIER TALYA — ALL MOBILE DIVIDERS
