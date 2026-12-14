@@ -5576,3 +5576,54 @@ html body .ec-store.ec-store__legal-page
     color: HighlightText !important;
     -webkit-text-fill-color: HighlightText !important;
 }
+/* ATELIER TALYA — LEGAL PAGE NAVIGATION */
+
+/* Allow legal page sections to be reordered */
+html body .ec-store.ec-store__legal-page
+.ec-store__content-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Move policy navigation above the heading */
+html body .ec-store.ec-store__legal-page
+.ec-page-links {
+    order: -1 !important;
+    margin-top: 0 !important;
+    margin-bottom: 25px !important;
+}
+
+/* Pink underlined navigation links */
+html body .ec-store.ec-store__legal-page
+.ec-page-links a,
+
+html body .ec-store.ec-store__legal-page
+.ec-page-links a * {
+    color: #ea73d1 !important;
+    -webkit-text-fill-color: #ea73d1 !important;
+    text-decoration: underline !important;
+    text-underline-offset: 4px !important;
+    text-decoration-thickness: 1px !important;
+}
+
+/* Navigation hover effect */
+html body .ec-store.ec-store__legal-page
+.ec-page-links a:hover {
+    opacity: 0.75 !important;
+}
+
+/* MOBILE — allow navigation links to wrap */
+@media screen and (max-width: 899px) {
+
+    html body .ec-store.ec-store__legal-page
+    .ec-page-links__wrapper {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 12px 20px !important;
+    }
+
+    html body .ec-store.ec-store__legal-page
+    .ec-page-links {
+        margin-bottom: 20px !important;
+    }
+}
