@@ -5507,27 +5507,27 @@ html body .ec-store.ec-store__confirmation-page
     border-color: #ea73d1 !important;
     opacity: 0.85 !important;
 }
-/* ATELIER TALYA — RETURNS POLICY PAGE ONLY */
+/* ATELIER TALYA — ALL LEGAL POLICY PAGES */
 
-/* All policy text and headings */
-html body .ec-store.ec-store__legal-page--returns
+/* All headings, body text and policy navigation */
+html body .ec-store.ec-store__legal-page
 :is(.ec-page-title, .ec-page-body, .ec-page-links),
 
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 :is(.ec-page-title, .ec-page-body, .ec-page-links) * {
     color: #1c1a49 !important;
     -webkit-text-fill-color: #1c1a49 !important;
 }
 
 /* Policy navigation links */
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 .ec-page-links a {
     color: #1c1a49 !important;
     -webkit-text-fill-color: #1c1a49 !important;
 }
 
 /* Print button — pink background */
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 .ec-page-buttons :is(button, .form-control__button) {
     background-color: #ea73d1 !important;
     border-color: #ea73d1 !important;
@@ -5535,42 +5535,42 @@ html body .ec-store.ec-store__legal-page--returns
     -webkit-text-fill-color: #fbf8f2 !important;
 }
 
-/* Print button text */
-html body .ec-store.ec-store__legal-page--returns
+/* Print button — cream text */
+html body .ec-store.ec-store__legal-page
 .ec-page-buttons :is(button, .form-control__button) * {
     color: #fbf8f2 !important;
     -webkit-text-fill-color: #fbf8f2 !important;
 }
 
 /* Print button hover */
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 .ec-page-buttons :is(button, .form-control__button):hover {
     opacity: 0.85 !important;
 }
 
-/* Bottom navigation — red labels and icons */
-html body .ec-store.ec-store__legal-page--returns
+/* Bottom navigation — red text and icons */
+html body .ec-store.ec-store__legal-page
 .ec-footer .ec-footer__link,
 
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 .ec-footer .ec-footer__link * {
     color: #e30613 !important;
     -webkit-text-fill-color: #e30613 !important;
 }
 
 /* Bottom navigation SVG icons */
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 .ec-footer svg [stroke]:not([stroke="none"]) {
     stroke: #e30613 !important;
 }
 
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 .ec-footer svg [fill]:not([fill="none"]) {
     fill: #e30613 !important;
 }
 
 /* Restore standard text selection */
-html body .ec-store.ec-store__legal-page--returns
+html body .ec-store.ec-store__legal-page
 ::selection {
     background-color: Highlight !important;
     color: HighlightText !important;
