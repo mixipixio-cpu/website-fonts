@@ -5241,3 +5241,104 @@ html body #tile-image-gallery-aZ7YyY .section__grid::scroll-button(*) {
     }
 
 }
+/* =========================================
+   ATELIER TALYA — CHECKOUT COLOUR FIX
+   SHIPPING & DELIVERY
+   ========================================= */
+
+/* Checkout text and order summary */
+html body .ec-store:has(.ec-cart-step),
+html body .ec-store:has(.ec-cart-step) .ec-cart,
+html body .ec-store:has(.ec-cart-step) .ec-cart-step,
+html body .ec-store:has(.ec-cart-step) .ec-cart-step__body,
+html body .ec-store:has(.ec-cart-step) .ec-cart-step__section,
+html body .ec-store:has(.ec-cart-step) .ec-cart__sidebar {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+}
+
+/* Headings, labels, product names and prices */
+html body .ec-store:has(.ec-cart-step)
+:is(h1, h2, h3, h4, h5, h6, p, label, strong,
+.ec-header-h1, .ec-header-h2, .ec-header-h3,
+.ec-header-h4, .ec-header-h5, .ec-header-h6,
+.ec-cart-step__title, .ec-cart-item__title,
+.ec-cart-item__price, .ec-cart-summary,
+.form-control__label) {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+}
+
+/* Input fields — restore text and borders */
+html body .ec-store:has(.ec-cart-step)
+:is(input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+textarea, select, .form-control__text) {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+    background-color: transparent !important;
+}
+
+/* Input field containers */
+html body .ec-store:has(.ec-cart-step)
+.form-control__text {
+    border: 1px solid rgba(28, 26, 73, 0.30) !important;
+    border-radius: 3px !important;
+}
+
+/* Input placeholders */
+html body .ec-store:has(.ec-cart-step)
+input::placeholder,
+html body .ec-store:has(.ec-cart-step)
+textarea::placeholder {
+    color: #9ba2cf !important;
+    -webkit-text-fill-color: #9ba2cf !important;
+    opacity: 1 !important;
+}
+
+/* Checkout links */
+html body .ec-store:has(.ec-cart-step) a,
+html body .ec-store:has(.ec-cart-step) a span,
+html body .ec-store:has(.ec-cart-step) .ec-link {
+    color: #ea73d1 !important;
+    -webkit-text-fill-color: #ea73d1 !important;
+}
+
+/* Primary checkout and continue buttons */
+html body .ec-store:has(.ec-cart-step)
+.form-control--primary
+.form-control__button:not(:disabled) {
+    background-color: #ea73d1 !important;
+    border-color: #ea73d1 !important;
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+    border-radius: 3px !important;
+}
+
+/* Primary button text */
+html body .ec-store:has(.ec-cart-step)
+.form-control--primary
+.form-control__button:not(:disabled) span {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+}
+
+/* Secondary checkout information */
+html body .ec-store:has(.ec-cart-step)
+:is(.ec-cart-step__description,
+.ec-cart-step__subtitle,
+.ec-text-muted) {
+    color: #9ba2cf !important;
+    -webkit-text-fill-color: #9ba2cf !important;
+}
+
+/* Checkbox and radio button accents */
+html body .ec-store:has(.ec-cart-step)
+:is(input[type="checkbox"], input[type="radio"]) {
+    accent-color: #ea73d1 !important;
+}
+
+/* Text selection */
+html body .ec-store:has(.ec-cart-step) ::selection {
+    background-color: #ea73d1 !important;
+    color: #1c1a49 !important;
+}
