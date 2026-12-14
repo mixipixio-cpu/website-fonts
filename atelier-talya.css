@@ -5478,3 +5478,32 @@ html body .ec-store.ec-store__confirmation-page ::selection {
     color: HighlightText !important;
     -webkit-text-fill-color: HighlightText !important;
 }
+/* =========================================
+   ATELIER TALYA — CONFIRMATION PAGE BUTTON
+   ========================================= */
+
+/* Pink button background */
+html body .ec-store.ec-store__confirmation-page
+.ec-confirmation__continue .form-control__button {
+    background: #ea73d1 !important;
+    border-color: #ea73d1 !important;
+    color: #fbf8f2 !important;
+    -webkit-text-fill-color: #fbf8f2 !important;
+}
+
+/* Cream button text */
+html body .ec-store.ec-store__confirmation-page
+.ec-confirmation__continue .form-control__button *,
+html body .ec-store.ec-store__confirmation-page
+.ec-confirmation__continue .form-control__button-text {
+    color: #fbf8f2 !important;
+    -webkit-text-fill-color: #fbf8f2 !important;
+}
+
+/* Hover — subtle fade only */
+html body .ec-store.ec-store__confirmation-page
+.ec-confirmation__continue .form-control__button:hover {
+    background: #ea73d1 !important;
+    border-color: #ea73d1 !important;
+    opacity: 0.85 !important;
+}
