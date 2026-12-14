@@ -5401,3 +5401,48 @@ html body .ec-store:has(.ec-cart-step)
 .ec-radiogroup__item + .ec-radiogroup__item {
     border-top: 1px solid #1c1a49 !important;
 }
+/* =========================================
+   ATELIER TALYA — CHECKOUT REFINEMENTS
+   ========================================= */
+
+/* SHIPPING METHOD — REMOVE DOUBLE OUTLINE */
+
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Retain a single navy border around the options */
+
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item {
+    border: 1px solid #1c1a49 !important;
+    background-color: #fbf8f2 !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Prevent double borders between options */
+
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item + .ec-radiogroup__item {
+    border-top: none !important;
+}
+
+/* NEXT — ALL HEADINGS AND DESCRIPTIONS NAVY */
+
+html body .ec-store
+.ec-cart-step--empty,
+html body .ec-store
+.ec-cart-step--empty *,
+html body .ec-store
+.ec-cart-step--empty .ec-cart-step__body,
+html body .ec-store
+.ec-cart-step--empty .ec-text-muted,
+html body .ec-store
+.ec-cart-step--empty .ec-cart-step__title {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+}
