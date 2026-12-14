@@ -5627,3 +5627,42 @@ html body .ec-store.ec-store__legal-page
         margin-bottom: 20px !important;
     }
 }
+/* ATELIER TALYA — GLOBAL ECWID BOTTOM NAVIGATION */
+
+/* Red navigation labels and icons across all store pages */
+html body .ec-store .ec-footer
+.ec-footer__cell a.ec-footer__link,
+
+html body .ec-store .ec-footer
+.ec-footer__cell a.ec-footer__link * {
+    color: #e30613 !important;
+    -webkit-text-fill-color: #e30613 !important;
+}
+
+/* Red SVG icon outlines */
+html body .ec-store .ec-footer
+.ec-footer__link svg[stroke]:not([stroke="none"]),
+
+html body .ec-store .ec-footer
+.ec-footer__link svg [stroke]:not([stroke="none"]) {
+    stroke: #e30613 !important;
+}
+
+/* Red SVG icon fills */
+html body .ec-store .ec-footer
+.ec-footer__link svg[fill]:not([fill="none"]),
+
+html body .ec-store .ec-footer
+.ec-footer__link svg [fill]:not([fill="none"]) {
+    fill: #e30613 !important;
+}
+
+/* Maintain red on hover and active states */
+html body .ec-store .ec-footer
+.ec-footer__cell a.ec-footer__link:is(:hover, :focus, :active),
+
+html body .ec-store .ec-footer
+.ec-footer__cell a.ec-footer__link:is(:hover, :focus, :active) * {
+    color: #e30613 !important;
+    -webkit-text-fill-color: #e30613 !important;
+}
