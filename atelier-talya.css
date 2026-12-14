@@ -5666,3 +5666,6 @@ html body .ec-store .ec-footer
     color: #e30613 !important;
     -webkit-text-fill-color: #e30613 !important;
 }
+.ec-cart-step--delivery .ec-radiogroup__item--disabled {
+    display:none !important;
+}
