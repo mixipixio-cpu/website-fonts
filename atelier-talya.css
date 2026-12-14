@@ -5197,3 +5197,47 @@ html body #tile-image-gallery-aZ7YyY .section__grid::scroll-button(*) {
     }
 
 }
+/* ==========================================
+   ATELIER TALYA — MOBILE MENU SCROLL FIX
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Allow the mobile navigation to scroll */
+
+    html body .ins-header__sidebar {
+        max-height: 100vh !important;
+        max-height: 100dvh !important;
+
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+
+        -webkit-overflow-scrolling: touch !important;
+        overscroll-behavior-y: contain !important;
+        touch-action: pan-y !important;
+
+        box-sizing: border-box !important;
+    }
+
+    /* Keep all navigation links accessible */
+
+    html body .ins-header__sidebar-menu {
+        height: auto !important;
+        min-height: 0 !important;
+
+        max-height: 65vh !important;
+        max-height: 65dvh !important;
+
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+
+        -webkit-overflow-scrolling: touch !important;
+        touch-action: pan-y !important;
+
+        padding-bottom: 40px !important;
+        padding-bottom: calc(40px + env(safe-area-inset-bottom)) !important;
+
+        box-sizing: border-box !important;
+    }
+
+}
