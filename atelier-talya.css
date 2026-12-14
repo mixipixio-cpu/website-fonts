@@ -5057,3 +5057,82 @@ html body #tile-image-gallery-aZ7YyY .section__grid::scroll-button(*) {
         box-sizing: border-box !important;
     }
 }
+/* ==========================================
+   ATELIER TALYA — NEW GOLD, NEW STORIES
+   RESPONSIVE DESKTOP ILLUSTRATION
+   ========================================== */
+
+@media screen and (min-width: 900px) {
+
+    /* Keep illustration within the cover section */
+
+    html body section#tile-cover-BkngpZ
+    .grid-layout-with-bleed {
+        position: relative !important;
+    }
+
+    /* Responsive illustration container */
+
+    html body section#tile-cover-BkngpZ
+    .ins-tile__background {
+        position: absolute !important;
+        top: 30px !important;
+        bottom: 30px !important;
+        right: clamp(20px, 2.5vw, 50px) !important;
+        left: auto !important;
+
+        width: 28% !important;
+        max-width: 28% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+        transform: none !important;
+
+        background-size: contain !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+
+        box-sizing: border-box !important;
+    }
+
+    /* Prevent image cropping or stretching */
+
+    html body section#tile-cover-BkngpZ
+    .ins-tile__background .ins-tile__image,
+
+    html body section#tile-cover-BkngpZ
+    .ins-tile__background picture {
+        position: absolute !important;
+        inset: 0 !important;
+
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        max-height: 100% !important;
+
+        background-size: contain !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+
+        transform: none !important;
+        margin: 0 !important;
+    }
+
+    /* Preserve the original illustration proportions */
+
+    html body section#tile-cover-BkngpZ
+    .ins-tile__background img {
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 100% !important;
+        max-height: 100% !important;
+
+        object-fit: contain !important;
+        object-position: center !important;
+        transform: none !important;
+    }
+
+}
