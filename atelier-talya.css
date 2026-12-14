@@ -5003,60 +5003,7 @@ html body #tile-image-gallery-aZ7YyY .section__grid::scroll-button(*) {
     display: none !important;
     visibility: hidden !important;
 }
-/* ATELIER TALYA — BESPOKE RESPONSIVE TEXT ALIGNMENT */
 
-@media screen and (min-width: 769px) {
-
-    html body .ins-header__dropdown--1-col:has(
-        a[href*="old-gold"],
-        a[href*="new-gold"],
-        a[title*="OLD GOLD"],
-        a[title*="NEW GOLD"],
-        a[aria-label*="OLD GOLD"],
-        a[aria-label*="NEW GOLD"]
-    ) {
-        padding-inline: 24px !important;
-        box-sizing: border-box !important;
-    }
-
-    html body .ins-header__dropdown--1-col:has(
-        a[href*="old-gold"],
-        a[href*="new-gold"],
-        a[title*="OLD GOLD"],
-        a[title*="NEW GOLD"],
-        a[aria-label*="OLD GOLD"],
-        a[aria-label*="NEW GOLD"]
-    ) a {
-        display: flex !important;
-        width: 100% !important;
-        max-width: 100% !important;
-        justify-content: center !important;
-        align-items: center !important;
-        text-align: center !important;
-        padding-inline: 0 !important;
-        margin-inline: 0 !important;
-        box-sizing: border-box !important;
-    }
-
-    html body .ins-header__dropdown--1-col:has(
-        a[href*="old-gold"],
-        a[href*="new-gold"],
-        a[title*="OLD GOLD"],
-        a[title*="NEW GOLD"],
-        a[aria-label*="OLD GOLD"],
-        a[aria-label*="NEW GOLD"]
-    ) span[data-part="content"] {
-        display: flex !important;
-        width: 100% !important;
-        justify-content: center !important;
-        text-align: center !important;
-        padding-inline: 0 !important;
-        margin-inline: 0 !important;
-        left: auto !important;
-        right: auto !important;
-        box-sizing: border-box !important;
-    }
-}
 /* ATELIER TALYA — NEW GOLD ILLUSTRATION
    RESPONSIVE DESKTOP — NO CROPPING */
 
@@ -5129,6 +5076,88 @@ html body #tile-image-gallery-aZ7YyY .section__grid::scroll-button(*) {
         object-position: center center !important;
 
         transform: none !important;
+    }
+
+}
+/* ATELIER TALYA — BESPOKE DROPDOWN
+   RESPONSIVE CENTRING FIX */
+
+@media screen and (min-width: 1200px) {
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="old-gold"],
+        a[href*="new-gold"],
+        a[title*="OLD GOLD"],
+        a[title*="NEW GOLD"],
+        a[aria-label*="OLD GOLD"],
+        a[aria-label*="NEW GOLD"]
+    ) {
+        padding: 15px 24px !important;
+        box-sizing: border-box !important;
+        text-align: center !important;
+    }
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="old-gold"],
+        a[href*="new-gold"],
+        a[title*="OLD GOLD"],
+        a[title*="NEW GOLD"],
+        a[aria-label*="OLD GOLD"],
+        a[aria-label*="NEW GOLD"]
+    ) :is(div, ul, li):has(a.ins-header__dropdown-link-title) {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        padding-inline: 0 !important;
+        margin-inline: 0 !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+
+        box-sizing: border-box !important;
+    }
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="old-gold"],
+        a[href*="new-gold"],
+        a[title*="OLD GOLD"],
+        a[title*="NEW GOLD"],
+        a[aria-label*="OLD GOLD"],
+        a[aria-label*="NEW GOLD"]
+    ) a.ins-header__dropdown-link-title {
+        display: flex !important;
+        width: fit-content !important;
+        max-width: 100% !important;
+
+        align-self: center !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        margin-inline: auto !important;
+        padding-inline: 0 !important;
+
+        text-align: center !important;
+        box-sizing: border-box !important;
+    }
+
+    html body .ins-header__dropdown--1-col:has(
+        a[href*="old-gold"],
+        a[href*="new-gold"],
+        a[title*="OLD GOLD"],
+        a[title*="NEW GOLD"],
+        a[aria-label*="OLD GOLD"],
+        a[aria-label*="NEW GOLD"]
+    ) span[data-part="content"] {
+        width: auto !important;
+        margin-inline: auto !important;
+        padding-inline: 0 !important;
+        justify-content: center !important;
+        text-align: center !important;
+        transform: none !important;
+        left: auto !important;
+        right: auto !important;
     }
 
 }
