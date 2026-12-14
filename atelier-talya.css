@@ -5336,9 +5336,68 @@ html body .ec-store:has(.ec-cart-step)
 :is(input[type="checkbox"], input[type="radio"]) {
     accent-color: #ea73d1 !important;
 }
+/* =========================================
+   ATELIER TALYA — SHIPPING METHOD COLOURS
+   ========================================= */
 
-/* Text selection */
+/* Restore default browser text selection */
 html body .ec-store:has(.ec-cart-step) ::selection {
-    background-color: #ea73d1 !important;
+    background-color: Highlight !important;
+    color: HighlightText !important;
+    -webkit-text-fill-color: HighlightText !important;
+}
+
+/* Shipping method container */
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup {
+    background: #fbf8f2 !important;
+    border-color: #1c1a49 !important;
+}
+
+/* Shipping method blocks — all states */
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item,
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item:hover,
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item--selected,
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item--disabled {
+    background: #fbf8f2 !important;
+    border-color: #1c1a49 !important;
     color: #1c1a49 !important;
+}
+
+/* Inner shipping method containers */
+html body .ec-store:has(.ec-cart-step)
+:is(.ec-radiogroup__body,
+.ec-radiogroup__container,
+.ec-radiogroup__data) {
+    background: transparent !important;
+    color: #1c1a49 !important;
+}
+
+/* Courier headings, descriptions and prices */
+html body .ec-store:has(.ec-cart-step)
+:is(.ec-radiogroup__title,
+.ec-radiogroup__text,
+.ec-radiogroup__data),
+html body .ec-store:has(.ec-cart-step)
+:is(.ec-radiogroup__title,
+.ec-radiogroup__text,
+.ec-radiogroup__data) * {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+}
+
+/* Navy outer border */
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup {
+    border: 1px solid #1c1a49 !important;
+}
+
+/* Navy divider between shipping options */
+html body .ec-store:has(.ec-cart-step)
+.ec-radiogroup__item + .ec-radiogroup__item {
+    border-top: 1px solid #1c1a49 !important;
 }
