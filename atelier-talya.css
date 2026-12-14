@@ -5446,3 +5446,35 @@ html body .ec-store
     color: #1c1a49 !important;
     -webkit-text-fill-color: #1c1a49 !important;
 }
+/* =========================================
+   ATELIER TALYA — ORDER CONFIRMATION PAGE
+   ========================================= */
+
+/* All order confirmation text — deep navy */
+
+html body .ec-store.ec-store__confirmation-page,
+html body .ec-store.ec-store__confirmation-page
+:is(h1, h2, h3, h4, h5, h6, p, span, strong, label,
+.ec-header-h1, .ec-header-h2, .ec-header-h3,
+.ec-text-muted, .ec-confirmation, .page-title__name),
+html body .ec-store.ec-store__confirmation-page
+.ec-confirmation div {
+    color: #1c1a49 !important;
+    -webkit-text-fill-color: #1c1a49 !important;
+}
+
+/* Retain pink links */
+
+html body .ec-store.ec-store__confirmation-page a,
+html body .ec-store.ec-store__confirmation-page a span {
+    color: #ea73d1 !important;
+    -webkit-text-fill-color: #ea73d1 !important;
+}
+
+/* Default browser text selection */
+
+html body .ec-store.ec-store__confirmation-page ::selection {
+    background-color: Highlight !important;
+    color: HighlightText !important;
+    -webkit-text-fill-color: HighlightText !important;
+}
